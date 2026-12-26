@@ -23,6 +23,7 @@ V1 = S3 / "Manuscript_zh_v1_中国安全科学学报.md"
 V2 = S3 / "Manuscript_zh_v2_中国安全科学学报.md"
 V3 = S3 / "Manuscript_zh_v3_中国安全科学学报.md"
 V4 = S3 / "Manuscript_zh_v4_中国安全科学学报.md"
+V5 = S3 / "Manuscript_zh_v5_中国安全科学学报.md"
 
 
 def sha256(p):
@@ -82,7 +83,7 @@ LOC_CN = {
 }
 
 
-def run_checks(md_path, include_v2=False, version="v1", include_v3=False, include_v4=False):
+def run_checks(md_path, include_v2=False, version="v1", include_v3=False, include_v4=False, include_v5=False):
     text = Path(md_path).read_text(encoding="utf-8")
     t = ns(text)
     lines = text.splitlines()
@@ -330,7 +331,7 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
         "")
 
     # ================= D. Table 3 =================
-    if version == "v4":
+    if version in ("v4", "v5"):
         panel_a = {
             "INTERSECTION": "| INTERSECTION | 157 | 2.58 | 1.632（1.352—1.970） | 2.78e-07 | 3.75e-06 | 1.39e-06 |",
             "LAST OPEN CROSSCUT": "| LAST OPEN CROSSCUT | 303 | 1.33 | 0.843（0.721—0.984） | 0.0308 | 0.1643 | 0.1538 |",
@@ -338,6 +339,8 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
             "SLOPE/INCLINED SHAFT": "| SLOPE/INCLINED SHAFT | 32 | 1.70 | 1.078（0.752—1.546） | 0.681 | 1.000 | 1.000 |",
             "UNDERGROUND SHOP/OFFICE": "| UNDERGROUND SHOP/OFFICE | 18 | 1.61 | 1.018（0.636—1.629） | 0.942 | 1.000 | 1.000 |",
         }
+        if version == "v5":
+            panel_a["FACE"] = "| FACE（参照） | 325 | 1.58 | 1.000 | — | — | — |"
     else:
         panel_a = {
             "INTERSECTION": "| INTERSECTION | 157 | 2.58 | 1.632 | 2.78e-07 | 1.39e-06 |",
@@ -576,7 +579,16 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
             missing.append(n2)
     add("H", "H1 中文摘要全部数字在正文或英文摘要中复现", not missing, str(missing))
 
-    if version == "v4":
+    if version == "v5":
+        add("H", "H2 摘要结论限定六类主要位置、非暴露调整风险差异与煤矿软化限定（数值上主要见于煤矿，金属非金属接近零，交互p=0.1590）",
+            "【结论】井下伤害计数集中于近工作面，六类主要位置中交叉点严重与死亡占比最高，该错位在数值上主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零（1.94%对1.92%），交互p=0.1590。位置层无工时分母，错位为计数构成与严重占比构成对比，非暴露调整风险差异。" in text,
+            "")
+        add("H", "H3 英文摘要结论含 among the six main locations、numerically concentrated in coal mines、near zero in metal/non-metal 与 interaction p=0.1590",
+            "among the six main locations" in text and "not an exposure-adjusted risk difference" in text
+            and "numerically concentrated in coal mines" in text and "near zero in metal/non-metal mines" in text
+            and "interaction p=0.1590" in text and "mainly coal-driven" not in text,
+            "")
+    elif version == "v4":
         add("H", "H2 摘要结论限定六类主要位置、非暴露调整风险差异与煤矿驱动限定",
             "【结论】井下伤害计数集中于近工作面，六类主要位置中交叉点严重与死亡占比最高，该错位主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零差异（1.94%对1.92%）。位置层无工时分母，错位为计数构成与严重占比构成对比，非暴露调整风险差异。" in text,
             "")
@@ -630,7 +642,7 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
     concl_tokens = ["55 221", "22 765", "41.23%", "20 579", "37.27%", "43 344", "78.49%", "6 091",
                     "11.03%", "2.58%", "1.58%", "1.632", "1.39e-06", "1.17%", "7 247", "63.01%",
                     "12.289", "4.444", "−63.8%", "−3.96%", "1.053%", "1.525%"]
-    concl = lines[235] if len(lines) > 235 else ""
+    concl = (lines[236] if len(lines) > 236 else "") if version == "v5" else (lines[235] if len(lines) > 235 else "")
     add("H", "H9 结论四条关键数值与正文一致",
         all(x.replace(" ", "") in ns(concl) for x in concl_tokens), concl[:80])
 
@@ -750,7 +762,10 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
     # ================= J. abstract & structure =================
     zh_nonws = len(re.sub(r"\s", "", zh_abs))
     zh_cn = len(re.findall(r"[\u4e00-\u9fff]", zh_abs))
-    if version == "v4":
+    if version == "v5":
+        exp_zh = (421, 231)
+        exp_en = 305
+    elif version == "v4":
         exp_zh = (415, 227)
         exp_en = 303
     elif version == "v3":
@@ -805,11 +820,12 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
         and "16263597@cumt.edu.cn" in text and "**中图分类号：** X928" in text and "**文献标志码：** A" in text,
         "")
 
-    add("J", "J7 5 张主表、3 条图注、297 行，v1/v2/v3 结构一致",
+    exp_lines = 298 if version == "v5" else 297
+    add("J", f"J7 5 张主表、3 条图注、{exp_lines} 行，结构一致",
         len(re.findall(r"^表 (\d+) ", text, flags=re.M)) == 5
         and len(re.findall(r"^\*\*Table (\d+)\*\*", text, flags=re.M)) == 5
         and len(re.findall(r"^\*\*Figure (\d+)\*\*", text, flags=re.M)) == 3
-        and len(lines) == 297,
+        and len(lines) == exp_lines,
         f"lines={len(lines)}")
 
     add("J", "J8 稿内无半角分号、无 —— 破折号、无 …… 省略号（写作规范）",
@@ -1059,6 +1075,72 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False, includ
         add("N", "N15 Numbers_traceability 与 Revision_notes_v4 已对齐 v4（SHA 12410310）",
             "Manuscript_zh_v4_中国安全科学学报.md" in nt and "12410310" in nt
             and "Manuscript_zh_v4_中国安全科学学报.md" in rev4 and "12410310" in rev4,
+            "")
+
+    # ================= O. v5-specific (Gate B v4 revisions) =================
+    if include_v5:
+        v4_sha = sha256(V4)
+        v5_sha = sha256(V5)
+        add("O", "O1 v4 原稿未改（44,874 字节，SHA-256 12410310…385d3）",
+            V4.exists() and V4.stat().st_size == 44874
+            and v4_sha == "124103101cc288fb9e582f4b869c7e048adfc199615fc76b44154cce014385d3",
+            v4_sha)
+        add("O", "O2 v5 文件 45,765 字节、298 行、SHA-256 b32d3574…619fd1",
+            V5.exists() and V5.stat().st_size == 45765 and v5_sha.startswith("b32d3574")
+            and v5_sha == "b32d35743aed8fd71b655d745c1e466c9c0be238fe5086364dab4a1ffc619fd1",
+            f"{V5.stat().st_size if V5.exists() else 0} {v5_sha}")
+        v4_lines = V4.read_text(encoding="utf-8").splitlines()
+        v5_lines = Path(md_path).read_text(encoding="utf-8").splitlines()
+        face_row_ok = len(v5_lines) == 298 and v5_lines[136] == "| FACE（参照） | 325 | 1.58 | 1.000 | — | — | — |"
+        aligned = v5_lines[:136] + v5_lines[137:] if len(v5_lines) == 298 else []
+        changed = [i + 1 for i, (x, y) in enumerate(zip(v4_lines, aligned)) if x != y]
+        add("O", "O3 v4→v5 改动 9 行（L1、23、29、93、127、154、186、222、236）并插入 L137 FACE 参照行，其余行逐字不变",
+            changed == [1, 23, 29, 93, 127, 154, 186, 222, 236] and face_row_ok,
+            f"{changed} face={face_row_ok}")
+        add("O", "O4 D-P1-1/D-P1-2 煤矿驱动措辞软化为数值描述（中英摘要、2.6、3.3 其五与结论第 2) 条）且中文摘要补交互p=0.1590",
+            "主要由煤矿驱动" not in text and "mainly coal-driven" not in text
+            and "该错位主要见于煤矿" not in text
+            and "该错位在数值上主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零（1.94%对1.92%），交互p=0.1590" in text
+            and "this excess was numerically concentrated in coal mines (2.65% vs 1.53% at the face)" in text
+            and "提示交叉点的严重度错位在数值上主要见于煤矿层，但交互检验未达显著，矿种差异的效应修饰证据有限" in text
+            and "交互检验 p=0.1590 未达显著，合并结果中的交叉点错位在数值上主要见于煤矿层" in text
+            and "该错位在数值上主要见于煤矿层（煤矿交叉点 2.65% 对工作面 1.53%，金属非金属 1.94% 对 1.92%）" in text
+            and "在金属非金属中接近零差异，交互检验 p=0.1590 未达显著" in text,
+            "")
+        add("O", "O5 D-P1-3/K-P1-4 2.2 节与表 3 注写明 Katz 95% CI 未作多重比较校正，并解释最后开放横川区间不含 1 与 Bonferroni/Fisher 校正 p 的对应关系",
+            "严重占比比的 95% CI 未作多重比较校正，故最后开放横川的区间（0.721 至 0.984）不含 1 而 Bonferroni 校正 p=0.1538 与 Fisher 校正 p=0.1643 均大于 0.05" in text
+            and "未作多重比较校正，最后开放横川的区间不含 1 而其 Bonferroni 校正 p=0.1538、Fisher 校正 p=0.1643 均大于 0.05" in text
+            and "但 Bonferroni 校正后不显著（p=0.1538，Fisher 校正 p=0.1643）" in text,
+            "")
+        face = {r["location"]: r for r in res["primary_location_table"]}["FACE"]
+        add("O", "O6 D-P2-1 表 3 Panel A 增 FACE 参照行（325 例、1.58%、1.000），数值取自阶段 2",
+            face_row_ok and face["severe_01_02"] == 325 and face["severe_pct"] == 1.58
+            and "FACE 参照行列其自身计数与占比（严重占比比 1.000）作为比较基线" in text,
+            "")
+        add("O", "O7 D-P2-2 中文摘要结果句补六类主要位置中限定（六类主要位置中死亡占比1.17%最高）",
+            "（校正p=1.39e-06），六类主要位置中死亡占比1.17%最高" in text,
+            "")
+        add("O", "O8 D-P2-3 2.5 节位置份额趋势补位置层无工时分母与工时或报告变化的替代解释",
+            "位置层面没有独立工时分母，位置份额变化也可能反映各位置工时分布或报告习惯的变化，而非仅伤害本身的变化" in text,
+            "")
+        c4 = Counter(re.findall(r"\d+(?:\.\d+)?", V4.read_text(encoding="utf-8").replace(" ", "")))
+        c5 = Counter(re.findall(r"\d+(?:\.\d+)?", text.replace(" ", "")))
+        rem = dict(c4 - c5)
+        add_ = dict(c5 - c4)
+        exp_rem = {"4": 1, "63.8": 1}
+        exp_add = {"5": 1, "1.58": 1, "0.1590": 1, "95": 1, "1": 2, "325": 1, "0.05": 2,
+                   "0.721": 1, "0.984": 1, "0.1538": 2, "0.1643": 3, "1.000": 2}
+        add("O", "O9 v4→v5 数字 token 差异与预期一致（删 1 个 4 与 63.8；增 FACE 参照行与校正说明数值）",
+            rem == exp_rem and add_ == exp_add,
+            f"rem={rem} add={add_}")
+        strobe_txt = (S3 / "STROBE清单_中文核对版.md").read_text(encoding="utf-8")
+        nt = (S3 / "Numbers_traceability.md").read_text(encoding="utf-8")
+        rev5 = (S3 / "Revision_notes_v5.md").read_text(encoding="utf-8") if (S3 / "Revision_notes_v5.md").exists() else ""
+        add("O", "O10 STROBE 清单、Numbers_traceability 与 Revision_notes_v5 已对齐 v5（SHA b32d3574）",
+            "Manuscript_zh_v5_中国安全科学学报.md" in strobe_txt and "45,765" in strobe_txt and "b32d3574" in strobe_txt
+            and "已报告（Reported） | 31 | 100%" in strobe_txt
+            and "Manuscript_zh_v5_中国安全科学学报.md" in nt and "b32d3574" in nt
+            and "Manuscript_zh_v5_中国安全科学学报.md" in rev5 and "b32d3574" in rev5,
             "")
 
     return checks

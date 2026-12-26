@@ -1,4 +1,4 @@
-> 中文投稿稿 v4（《中国安全科学学报》格式源稿）
+> 中文投稿稿 v5（《中国安全科学学报》格式源稿）
 
 # 美国地下矿山井下伤害的位置构成与位置内严重占比
 
@@ -20,13 +20,13 @@
 
 ## 摘要
 
-【目的】分析美国地下矿山伤害的位置构成与位置内严重及死亡占比。【方法】基于美国矿山安全与健康管理局事故与工时数据，主窗口2005—2024年55 221例井下伤害，用Wilson区间、卡方与Bonferroni校正、对数线性与Poisson模型分析。【结果】最后开放横川41.23%与工作面37.27%合计78.49%，交叉点占11.03%但严重占比2.58%为工作面1.58%的1.632倍（校正p=1.39e-06），死亡占比1.17%最高。2000—2024年每20万工时伤害率由12.289降至4.444（−63.8%），2005—2024年交叉点份额年升1.053%。【结论】井下伤害计数集中于近工作面，六类主要位置中交叉点严重与死亡占比最高，该错位主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零差异（1.94%对1.92%）。位置层无工时分母，错位为计数构成与严重占比构成对比，非暴露调整风险差异。
+【目的】分析美国地下矿山伤害的位置构成与位置内严重及死亡占比。【方法】基于美国矿山安全与健康管理局数据，主窗口2005—2024年55 221例井下伤害，用Wilson区间、卡方、Bonferroni校正、对数线性与Poisson模型分析。【结果】最后开放横川41.23%与工作面37.27%共78.49%，交叉点占11.03%但严重占比2.58%为工作面1.58%的1.632倍（校正p=1.39e-06），六类主要位置中死亡占比1.17%最高。2000—2024年每20万工时伤害率由12.289降至4.444，2005—2024年交叉点份额年升1.053%。【结论】井下伤害计数集中于近工作面，六类主要位置中交叉点严重与死亡占比最高，该错位在数值上主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零（1.94%对1.92%），交互p=0.1590。位置层无工时分母，错位为计数构成与严重占比构成对比，非暴露调整风险差异。
 
 **关键词：** 安全工程，地下矿山，井下伤害，发生位置，严重占比，采矿方法
 
 ## Abstract
 
-**Purpose:** To examine location composition and within-location severe and fatal injury shares of underground injuries in United States underground mines, 2005–2024, and to compare injury counts with severe shares; mining method is described only. **Methods:** Mine Safety and Health Administration (MSHA) accident and work-hour records for 2000–2024 were analysed, with 2005–2024 (55,221 underground injuries) as the primary window. Wilson 95% confidence intervals (CIs) described composition and severe and fatal shares. Location differences used chi-square tests and Cramér's V; face-referenced 2×2 tests used Bonferroni correction; log-linear and Poisson models with a work-hour offset estimated injury-rate (2000–2024) and location-share (2005–2024) trends; eight sensitivity analyses were performed. **Results:** The last open crosscut (22,765; 41.23%) and working face (20,579; 37.27%) accounted for 78.49% of underground injuries, whereas intersections accounted for 11.03% (6,091) but had a severe share of 2.58%, 1.632 times the face share of 1.58% (Bonferroni-corrected p=1.39e-06), and the highest fatal share among the six main locations (1.17%). Among 71 fatal intersection injuries, ignition or explosion of gas or dust (26; 36.62%) and powered haulage (24; 33.80%) led; roof or back falls (32; 32.99%) and rib or face falls (26; 26.80%) led among 97 fatal face injuries. Injuries per 200 000 work-hours fell from 12.289 (2000) to 4.444 (2024) (−63.8%; annual change −3.96%, 95% CI −4.45% to −3.47%), and the intersection share rose 1.053%/year in 2005–2024 (p=5.98e-06). **Conclusion:** Underground injuries were concentrated near the working face, whereas intersections ranked third in count but had the highest severe and fatal shares among the six main locations; this excess was mainly coal-driven (2.65% vs 1.53% at the face) and near zero in metal/non-metal mines (1.94% vs 1.92%; interaction p=0.1590). The comparison is not an exposure-adjusted risk difference and, without location-level work-hour denominators, reflects descriptive burden.
+**Purpose:** To examine location composition and within-location severe and fatal injury shares of underground injuries in United States underground mines, 2005–2024, and to compare injury counts with severe shares; mining method is described only. **Methods:** Mine Safety and Health Administration (MSHA) accident and work-hour records for 2000–2024 were analysed, with 2005–2024 (55,221 underground injuries) as the primary window. Wilson 95% confidence intervals (CIs) described composition and severe/fatal shares. Location differences used chi-square tests and Cramér's V; face-referenced 2×2 tests used Bonferroni correction; log-linear and Poisson models with a work-hour offset estimated injury-rate (2000–2024) and location-share (2005–2024) trends; eight sensitivity analyses were performed. **Results:** The last open crosscut (22,765; 41.23%) and working face (20,579; 37.27%) accounted for 78.49% of underground injuries, whereas intersections accounted for 11.03% (6,091) but had a severe share of 2.58%, 1.632 times the face share of 1.58% (Bonferroni-corrected p=1.39e-06), and the highest fatal share among the six main locations (1.17%). Among 71 fatal intersection injuries, ignition or explosion of gas or dust (26; 36.62%) and powered haulage (24; 33.80%) led; roof or back falls (32; 32.99%) and rib or face falls (26; 26.80%) led among 97 fatal face injuries. Injuries per 200 000 work-hours fell from 12.289 (2000) to 4.444 (2024) (−63.8%; annual change −3.96%, 95% CI −4.45% to −3.47%), and the intersection share rose 1.053%/year in 2005–2024 (p=5.98e-06). **Conclusion:** Underground injuries were concentrated near the working face, whereas intersections ranked third in count but had the highest severe and fatal shares among the six main locations; this excess was numerically concentrated in coal mines (2.65% vs 1.53% at the face) and near zero in metal/non-metal mines (1.94% vs 1.92%; interaction p=0.1590). The comparison is not an exposure-adjusted risk difference and, without location-level work-hour denominators, reflects descriptive burden.
 
 **Keywords:** Safety engineering; Underground mine; Underground injury; Injury location; Severe injury share; Mining method
 
@@ -90,7 +90,7 @@ UG_MINING_METHOD 共 8 类，含 NO VALUE FOUND。主窗口采矿方法缺失 3 
 
 ### 2.2 位置严重度比较与多重校正
 
-位置间严重占比整体差异有统计学意义（8×2 卡方 109.613，df=7，p=1.10e-20，Cramér V=0.0446），剔除 OTHER 与 NOT MARKED 后仍有差异（6×2 卡方 48.228，df=5，p=3.19e-09，V=0.0296）。两个 Cramér V 均较小，大样本下统计显著不等于关联强度大，p 值不宜过度解读。与工作面比较，交叉点严重占比为工作面的 1.632 倍（95% CI 1.352 至 1.970，2×2 卡方 p=2.78e-07，5 次 Bonferroni 校正 p=1.39e-06，Fisher 校正 p=3.75e-06）。最后开放横川低于工作面（严重占比比 0.843，95% CI 0.721 至 0.984，未校正 p=0.0308），但 Bonferroni 校正后不显著（p=0.1538）。其余三类位置的严重占比比为 1.018 至 1.140，未校正 p 均大于 0.3。表 3 Panel A 列出主比较结果、Fisher 校正 p 与严重占比比的 Katz 95% 置信区间。
+位置间严重占比整体差异有统计学意义（8×2 卡方 109.613，df=7，p=1.10e-20，Cramér V=0.0446），剔除 OTHER 与 NOT MARKED 后仍有差异（6×2 卡方 48.228，df=5，p=3.19e-09，V=0.0296）。两个 Cramér V 均较小，大样本下统计显著不等于关联强度大，p 值不宜过度解读。与工作面比较，交叉点严重占比为工作面的 1.632 倍（95% CI 1.352 至 1.970，2×2 卡方 p=2.78e-07，5 次 Bonferroni 校正 p=1.39e-06，Fisher 校正 p=3.75e-06）。最后开放横川低于工作面（严重占比比 0.843，95% CI 0.721 至 0.984，未校正 p=0.0308），但 Bonferroni 校正后不显著（p=0.1538，Fisher 校正 p=0.1643）。其余三类位置的严重占比比为 1.018 至 1.140，未校正 p 均大于 0.3。表 3 Panel A 列出主比较结果、Fisher 校正 p 与严重占比比的 Katz 95% 置信区间。严重占比比的 95% CI 未作多重比较校正，故最后开放横川的区间（0.721 至 0.984）不含 1 而 Bonferroni 校正 p=0.1538 与 Fisher 校正 p=0.1643 均大于 0.05，两者分别对应未校正与多重校正后的推断，不构成矛盾。
 
 ### 2.3 采矿方法、事故类别与死亡构成
 
@@ -124,7 +124,7 @@ UG_MINING_METHOD 共 8 类，含 NO VALUE FOUND。主窗口采矿方法缺失 3 
 
 2000—2024 年井下伤害由 5 426 例降至 1 630 例（−70.0%），井下工时由 88 305 822 小时降至 73 363 095 小时（−16.9%），每 20 万工时伤害率由 12.289 降至 4.444（−63.8%）。对数线性年变化 −3.96%（95% CI −4.45% 至 −3.47%，R²=0.9206，p=3.79e-14），Poisson 工时偏移模型年变化 −4.354%（95% CI −4.457% 至 −4.251%）。敏感性：2000—2019 年 −4.629%，剔除 2020 年 −3.942%，2005—2024 年 −3.084%。2020 年井下伤害 1 441 例，严重 28 例（1.94%）。表 4 Panel A 与图 3 Panel a 给出。
 
-2005—2024 年位置份额 Poisson 趋势（表 4 Panel B 与图 3 Panel b）显示，最后开放横川份额年降 1.525%（95% CI −1.763% 至 −1.286%，p=1.98e-35），交叉点年升 1.053%（95% CI 0.596% 至 1.512%，p=5.98e-06），工作面年升 0.530%（95% CI 0.281% 至 0.780%，p=2.96e-05），竖井年升 5.260%（95% CI 4.570% 至 5.956%，p=1.32e-52），斜井年升 1.432%（95% CI 0.610% 至 2.260%，p=6.10e-04），地下车间与办公室年变化 0.292%（p=0.592）。竖井与斜井的基数较小，其份额年变化百分比应结合例数谨慎解读。
+2005—2024 年位置份额 Poisson 趋势（表 4 Panel B 与图 3 Panel b）显示，最后开放横川份额年降 1.525%（95% CI −1.763% 至 −1.286%，p=1.98e-35），交叉点年升 1.053%（95% CI 0.596% 至 1.512%，p=5.98e-06），工作面年升 0.530%（95% CI 0.281% 至 0.780%，p=2.96e-05），竖井年升 5.260%（95% CI 4.570% 至 5.956%，p=1.32e-52），斜井年升 1.432%（95% CI 0.610% 至 2.260%，p=6.10e-04），地下车间与办公室年变化 0.292%（p=0.592）。竖井与斜井的基数较小，其份额年变化百分比应结合例数谨慎解读。位置层面没有独立工时分母，位置份额变化也可能反映各位置工时分布或报告习惯的变化，而非仅伤害本身的变化。
 
 表 3 位置严重占比的两两比较、全局检验与矿种分层
 
@@ -134,6 +134,7 @@ Panel A 与工作面比较（主 5 类位置，5 次 Bonferroni 校正）
 
 | 位置 | 严重/例 | 严重占比/% | 严重占比比（95% CI，对工作面） | 2×2 卡方 p | Fisher 校正 p | Bonferroni p |
 |---|---:|---:|---:|---:|---:|---:|
+| FACE（参照） | 325 | 1.58 | 1.000 | — | — | — |
 | INTERSECTION | 157 | 2.58 | 1.632（1.352—1.970） | 2.78e-07 | 3.75e-06 | 1.39e-06 |
 | LAST OPEN CROSSCUT | 303 | 1.33 | 0.843（0.721—0.984） | 0.0308 | 0.1643 | 0.1538 |
 | VERTICAL SHAFT | 49 | 1.80 | 1.140（0.846—1.535） | 0.389 | 1.000 | 1.000 |
@@ -151,7 +152,7 @@ Panel B 全局检验与煤矿、金属非金属分层
 | SLOPE/INCLINED SHAFT | 1 419 | 1.55 | 460 | 2.17 |
 | UNDERGROUND SHOP/OFFICE | 415 | 0.96 | 705 | 1.99 |
 
-注：Panel A 为各位置与工作面（FACE）严重占比的 2×2 卡方检验与严重占比比，Bonferroni 校正限定在 5 次主比较，含 OTHER 与 NOT MARKED 的 7 次比较为敏感性。严重占比比的 95% CI 按 Katz 对数区间计算，Fisher 校正 p 为 5 次 Bonferroni 校正的 Fisher 精确检验 p，Bonferroni p 为 5 次 Bonferroni 校正的 2×2 卡方 p。Cramér V 较小，提示大样本下 p 值不宜过度解读。Panel B 全局 8×2 卡方 109.613（df=7，p=1.10e-20，Cramér V=0.0446），剔除 OTHER 与 NOT MARKED 后 6×2 卡方 48.228（df=5，p=3.19e-09，V=0.0296）。位置与矿种分布卡方 3 655.177（df=7，p<0.001，V=0.2573）。位置与矿种对严重伤害的 logistic 交互似然比检验卡方 7.95（df=5，p=0.1590，n=55 156，主 6 类位置）。OTHER 与 NOT MARKED 严重占比分别为 13.04% 与 15.79%，因计数小未纳入交互检验。
+注：Panel A 为各位置与工作面（FACE）严重占比的 2×2 卡方检验与严重占比比，FACE 参照行列其自身计数与占比（严重占比比 1.000）作为比较基线，Bonferroni 校正限定在 5 次主比较，含 OTHER 与 NOT MARKED 的 7 次比较为敏感性。严重占比比的 95% CI 按 Katz 对数区间计算，未作多重比较校正，最后开放横川的区间不含 1 而其 Bonferroni 校正 p=0.1538、Fisher 校正 p=0.1643 均大于 0.05。Fisher 校正 p 为 5 次 Bonferroni 校正的 Fisher 精确检验 p，Bonferroni p 为 5 次 Bonferroni 校正的 2×2 卡方 p。Cramér V 较小，提示大样本下 p 值不宜过度解读。Panel B 全局 8×2 卡方 109.613（df=7，p=1.10e-20，Cramér V=0.0446），剔除 OTHER 与 NOT MARKED 后 6×2 卡方 48.228（df=5，p=3.19e-09，V=0.0296）。位置与矿种分布卡方 3 655.177（df=7，p<0.001，V=0.2573）。位置与矿种对严重伤害的 logistic 交互似然比检验卡方 7.95（df=5，p=0.1590，n=55 156，主 6 类位置）。OTHER 与 NOT MARKED 严重占比分别为 13.04% 与 15.79%，因计数小未纳入交互检验。
 
 表 4 2000—2024 年每 20 万工时井下伤害率趋势与 2005—2024 年位置份额趋势
 
@@ -183,7 +184,7 @@ Panel B 2005—2024 年位置份额 Poisson 趋势（以当年井下伤害总数
 
 ### 2.6 矿种分层与敏感性
 
-煤矿 47 304 例，金属非金属 7 917 例，位置分布差异显著（卡方 3 655.177，df=7，p<0.001，V=0.2573）。煤矿中交叉点严重占比 2.65%（n=5 474）对工作面 1.53%，金属非金属中交叉点 1.94%（n=617）对工作面 1.92%。位置与矿种对严重伤害的交互不显著（似然比卡方 7.95，df=5，p=0.1590，n=55 156），提示交叉点的严重度错位主要由煤矿驱动。表 5 与表 3 Panel B 给出 8 项敏感性 S1 至 S8。在剔除 NOT MARKED、剔除方法缺失、煤矿单层、剔除 2020 年、剔除 OTHER 与 NOT MARKED 这 5 个情景中，交叉点严重占比保持在 2.58% 至 2.65%，工作面保持在 1.53% 至 1.58%，方向与幅度稳定。金属非金属单层的交叉点 1.94% 与工作面 1.92% 接近。替代窗口 2004—2024 年交叉点 11.01%（严重 2.56%），工作面 37.33%（严重 1.56%）。宽口径严重伤害（01 至 04）31 321 例（56.72%），交叉点 61.30% 高于工作面 56.77% 与最后开放横川 56.62%。
+煤矿 47 304 例，金属非金属 7 917 例，位置分布差异显著（卡方 3 655.177，df=7，p<0.001，V=0.2573）。煤矿中交叉点严重占比 2.65%（n=5 474）对工作面 1.53%，金属非金属中交叉点 1.94%（n=617）对工作面 1.92%。位置与矿种对严重伤害的交互不显著（似然比卡方 7.95，df=5，p=0.1590，n=55 156），提示交叉点的严重度错位在数值上主要见于煤矿层，但交互检验未达显著，矿种差异的效应修饰证据有限。表 5 与表 3 Panel B 给出 8 项敏感性 S1 至 S8。在剔除 NOT MARKED、剔除方法缺失、煤矿单层、剔除 2020 年、剔除 OTHER 与 NOT MARKED 这 5 个情景中，交叉点严重占比保持在 2.58% 至 2.65%，工作面保持在 1.53% 至 1.58%，方向与幅度稳定。金属非金属单层的交叉点 1.94% 与工作面 1.92% 接近。替代窗口 2004—2024 年交叉点 11.01%（严重 2.56%），工作面 37.33%（严重 1.56%）。宽口径严重伤害（01 至 04）31 321 例（56.72%），交叉点 61.30% 高于工作面 56.77% 与最后开放横川 56.62%。
 
 表 5 敏感性分析 S1 至 S8
 
@@ -219,7 +220,7 @@ MSHA 全库研究多为风险因素与预测模型。Amoako 等[2]用 logistic �
 
 ### 3.3 竞争性解释与可检验含义
 
-上述结果有五条竞争性解释。其一，暴露时间与作业人员构型。若交叉点伤害计数占比低而严重占比高是因为作业暴露较少而单次事件后果更重，则位置构成应与暴露份额成比例。本数据位置层面没有工时分母，无法直接检验，可检验含义是若未来能按交叉点和工作面记录停留时间或工时，交叉点伤害例数占比 11.03% 应接近其暴露份额，否则提示单次事件严重度差异。其二，空间几何与能量类型。若交叉点跨度大、应力集中导致失稳后果更重，交叉点严重伤害与死亡应偏向顶板垮落与片帮，但交叉点 71 例死亡中瓦斯煤尘爆炸 26 例与动力运输 24 例居前，顶板垮落仅 13 例（18.31%）。这提示交叉点的严重度错位更可能来自高能车辆运输与瓦斯煤尘爆炸的后果，而非仅由支护失稳驱动，与 Sinha 与 Chugh[12]对交叉点支护应力的关注形成互补。其三，采矿方法与作业组织。连续采煤机占 63.30%，位置与采矿方法关联卡方 7 282.360 且 V=0.1373，与这一方向相容，但数据未按班次、工种与任务类型分层，不能把方法差异定为已证实机制。其四，报告口径与编码变化。2003—2004 年位置编码断点已据以收敛主窗口，若 2005—2024 年报告习惯或严重度编码仍有变化，份额趋势会被高估或低估，剔除 2020 年、替代窗口与剔除方法缺失后方向一致，但不能排除结构变化。其五，矿种构成。煤矿占主窗口 85.66%，分层显示金属非金属交叉点 1.94% 对工作面 1.92% 的差异接近为零，交互检验 p=0.1590，说明合并结果中的交叉点错位主要由煤矿驱动，外推应限定在以煤矿为主的井下矿山。
+上述结果有五条竞争性解释。其一，暴露时间与作业人员构型。若交叉点伤害计数占比低而严重占比高是因为作业暴露较少而单次事件后果更重，则位置构成应与暴露份额成比例。本数据位置层面没有工时分母，无法直接检验，可检验含义是若未来能按交叉点和工作面记录停留时间或工时，交叉点伤害例数占比 11.03% 应接近其暴露份额，否则提示单次事件严重度差异。其二，空间几何与能量类型。若交叉点跨度大、应力集中导致失稳后果更重，交叉点严重伤害与死亡应偏向顶板垮落与片帮，但交叉点 71 例死亡中瓦斯煤尘爆炸 26 例与动力运输 24 例居前，顶板垮落仅 13 例（18.31%）。这提示交叉点的严重度错位更可能来自高能车辆运输与瓦斯煤尘爆炸的后果，而非仅由支护失稳驱动，与 Sinha 与 Chugh[12]对交叉点支护应力的关注形成互补。其三，采矿方法与作业组织。连续采煤机占 63.30%，位置与采矿方法关联卡方 7 282.360 且 V=0.1373，与这一方向相容，但数据未按班次、工种与任务类型分层，不能把方法差异定为已证实机制。其四，报告口径与编码变化。2003—2004 年位置编码断点已据以收敛主窗口，若 2005—2024 年报告习惯或严重度编码仍有变化，份额趋势会被高估或低估，剔除 2020 年、替代窗口与剔除方法缺失后方向一致，但不能排除结构变化。其五，矿种构成。煤矿占主窗口 85.66%，分层显示金属非金属交叉点 1.94% 对工作面 1.92% 的差异接近为零，交互检验 p=0.1590 未达显著，合并结果中的交叉点错位在数值上主要见于煤矿层，外推应限定在以煤矿为主的井下矿山。
 
 ### 3.4 局限与边界
 
@@ -233,7 +234,7 @@ MSHA 全库研究多为风险因素与预测模型。Amoako 等[2]用 logistic �
 
 ## 4 结论
 
-1) 2005—2024 年美国地下矿山井下伤害 55 221 例，最后开放横川 22 765 例（41.23%）与工作面 20 579 例（37.27%）合计 43 344 例（78.49%），井下伤害计数集中于近工作面区域。2) 交叉点 6 091 例（11.03%）严重占比 2.58% 为工作面 1.58% 的 1.632 倍（95% CI 1.352 至 1.970，Bonferroni 校正 p=1.39e-06），死亡占比 1.17% 为六类主要位置最高，位置计数构成与严重占比构成不一致，该对比不是暴露调整后的风险差异。该错位主要由煤矿驱动（煤矿交叉点 2.65% 对工作面 1.53%，金属非金属 1.94% 对 1.92%，交互 p=0.1590），在金属非金属中接近零差异。3) 位置与事故类别及采矿方法显著关联（V 为 0.1407 与 0.1373），交叉点死亡以瓦斯煤尘爆炸 26 例（36.62%）与动力运输 24 例（33.80%）为主，工作面死亡以顶板垮落 32 例（32.99%）与片帮 26 例（26.80%）为主，顶板片帮伤害 7 247 例中 63.01% 在工作面，采矿方法仅作描述性展开。4) 2000—2024 年每 20 万工时井下伤害率由 12.289 降至 4.444（−63.8%，年变化 −3.96%），2005—2024 年交叉点份额年升 1.053% 而最后开放横川年降 1.525%。位置层无工时分母，结果为描述性负担指标，提示交叉点高能运输与通风瓦斯管理、工作面顶板管理值得持续监测。
+1) 2005—2024 年美国地下矿山井下伤害 55 221 例，最后开放横川 22 765 例（41.23%）与工作面 20 579 例（37.27%）合计 43 344 例（78.49%），井下伤害计数集中于近工作面区域。2) 交叉点 6 091 例（11.03%）严重占比 2.58% 为工作面 1.58% 的 1.632 倍（95% CI 1.352 至 1.970，Bonferroni 校正 p=1.39e-06），死亡占比 1.17% 为六类主要位置最高，位置计数构成与严重占比构成不一致，该对比不是暴露调整后的风险差异。该错位在数值上主要见于煤矿层（煤矿交叉点 2.65% 对工作面 1.53%，金属非金属 1.94% 对 1.92%），在金属非金属中接近零差异，交互检验 p=0.1590 未达显著。3) 位置与事故类别及采矿方法显著关联（V 为 0.1407 与 0.1373），交叉点死亡以瓦斯煤尘爆炸 26 例（36.62%）与动力运输 24 例（33.80%）为主，工作面死亡以顶板垮落 32 例（32.99%）与片帮 26 例（26.80%）为主，顶板片帮伤害 7 247 例中 63.01% 在工作面，采矿方法仅作描述性展开。4) 2000—2024 年每 20 万工时井下伤害率由 12.289 降至 4.444（−63.8%，年变化 −3.96%），2005—2024 年交叉点份额年升 1.053% 而最后开放横川年降 1.525%。位置层无工时分母，结果为描述性负担指标，提示交叉点高能运输与通风瓦斯管理、工作面顶板管理值得持续监测。
 
 ## 声明
 
