@@ -1,5 +1,5 @@
 {
- "label": "Manuscript_zh_v3_中国安全科学学报.md",
+ "label": "Manuscript_zh_v4_中国安全科学学报.md",
  "total": 105,
  "pass": 105,
  "fail": 0,
@@ -54,7 +54,7 @@
    "pass": 8,
    "fail": 0
   },
-  "M": {
+  "N": {
    "total": 15,
    "pass": 15,
    "fail": 0
@@ -448,13 +448,13 @@
   },
   {
    "group": "H",
-   "name": "H2 摘要结论限定六类主要位置并写明非暴露调整风险差异",
+   "name": "H2 摘要结论限定六类主要位置、非暴露调整风险差异与煤矿驱动限定",
    "status": "PASS",
    "detail": ""
   },
   {
    "group": "H",
-   "name": "H3 英文摘要结论限定 among the six main locations 并写明非暴露调整风险差异",
+   "name": "H3 英文摘要结论含 among the six main locations、coal-driven 与 near zero in metal/non-metal",
    "status": "PASS",
    "detail": ""
   },
@@ -556,15 +556,15 @@
   },
   {
    "group": "J",
-   "name": "J1 中文摘要四要素与长度（非空白字符 407、汉字 231）",
+   "name": "J1 中文摘要四要素与长度（非空白字符 415、汉字 227）",
    "status": "PASS",
-   "detail": "407/231"
+   "detail": "415/227"
   },
   {
    "group": "J",
-   "name": "J2 英文摘要四段式与词数 296",
+   "name": "J2 英文摘要四段式与词数 303",
    "status": "PASS",
-   "detail": "296"
+   "detail": "303"
   },
   {
    "group": "J",
@@ -603,92 +603,92 @@
    "detail": "semi=0 dash=0 ell=0"
   },
   {
-   "group": "M",
-   "name": "M1 v2 原稿未改（42,139 字节，SHA-256 f6ba34f6…ff2ba85）",
+   "group": "N",
+   "name": "N1 v3 原稿未改（43,323 字节，SHA-256 579598cd…300058）",
    "status": "PASS",
-   "detail": "f6ba34f6dc137f1b32f677aca0b0610743a4e14298bff63f2d1d536d3ff2ba85"
+   "detail": "579598cd5650da0f1b7fccbe89cca8df434345369c1e88bed23b1e9bdf300058"
   },
   {
-   "group": "M",
-   "name": "M2 v3 文件 43,323 字节、297 行、SHA-256 579598cd…0058",
+   "group": "N",
+   "name": "N2 v4 文件 44,874 字节、297 行、SHA-256 12410310…385d3",
    "status": "PASS",
-   "detail": "43323 579598cd5650da0f1b7fccbe89cca8df434345369c1e88bed23b1e9bdf300058"
+   "detail": "44874 124103101cc288fb9e582f4b869c7e048adfc199615fc76b44154cce014385d3"
   },
   {
-   "group": "M",
-   "name": "M3 v2→v3 仅改 21 行：1、3、13、23、25、29、31、41、47、55、59、63、93、97、117、127、135、154、232、236、242",
+   "group": "N",
+   "name": "N3 v3→v4 仅改 20 行：1、23、29、35、41、47、89、93、135—141、154、236、242、293、295",
    "status": "PASS",
-   "detail": "[1, 3, 13, 23, 25, 29, 31, 41, 47, 55, 59, 63, 93, 97, 117, 127, 135, 154, 232, 236, 242]"
+   "detail": "[1, 23, 29, 35, 41, 47, 89, 93, 135, 136, 137, 138, 139, 140, 141, 154, 236, 242, 293, 295]"
   },
   {
-   "group": "M",
-   "name": "M4 P0-1 题名与核心主张收窄到位置层，采矿方法仅作描述性展开",
-   "status": "PASS",
-   "detail": ""
-  },
-  {
-   "group": "M",
-   "name": "M5 P0-2 摘要压缩：中文 407 非空白字符/231 汉字，英文 296 词",
-   "status": "PASS",
-   "detail": "407/231/296"
-  },
-  {
-   "group": "M",
-   "name": "M6 P1-1 全文改称严重占比比（prevalence ratio），无风险比",
-   "status": "PASS",
-   "detail": "严重占比比=5"
-  },
-  {
-   "group": "M",
-   "name": "M7 P1-2 结论监测句与交叉点死亡机制一致",
+   "group": "N",
+   "name": "N4 D-P1-1 摘要、结论第 2) 条与英文摘要补煤矿驱动限定与金属非金属接近零差异",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M8 P1-3 数据与代码可用性写入公开 GitHub 仓库链接",
+   "group": "N",
+   "name": "N5 K-P1-2 引言末段补中国矿山事故统计作业地点与作业方式口径程序性参照句",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M9 P1-4 表 2 注写明小计数与缺失编码伪影、仅作描述",
+   "group": "N",
+   "name": "N6 K-P1-3 表 3 Panel A 新增 Fisher 校正 p 列并取阶段 2 结果全 5 类数值",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M10 P1-5 3.5 节补中国口径映射与字段一致性核查",
+   "group": "N",
+   "name": "N7 D-P2-1 严重占比比 Katz 95% CI 由阶段 2 计数复算并写入表 3、2.2 与结论",
+   "status": "PASS",
+   "detail": "{'LAST OPEN CROSSCUT': (0.843, 0.721, 0.984), 'INTERSECTION': (1.632, 1.352, 1.97), 'VERTICAL SHAFT': (1.14, 0.846, 1.535), 'SLOPE/INCLINED SHAFT': (1.078, 0.752, 1.546), 'UNDERGROUND SHOP/OFFICE': (1.018, 0.636, 1.629)}"
+  },
+  {
+   "group": "N",
+   "name": "N8 D-P2-2 数据与代码可用性补缓存下载日期与仓库 docs/data_manifest.md SHA-256 清单",
+   "status": "PASS",
+   "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round016_msha_loc\\public_repo_msha\\docs\\data_manifest.md"
+  },
+  {
+   "group": "N",
+   "name": "N9 D-P2-3 2.2 与表 3 注补 Cramér V 效应量解释（大样本 p 值不宜过读）",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M11 P2-1 摘要、1.3 与结论写明需非暴露调整风险差异",
+   "group": "N",
+   "name": "N10 D-P2-4 「国年」全部改为「年度」，保留「年度-位置」",
+   "status": "PASS",
+   "detail": "国年=0"
+  },
+  {
+   "group": "N",
+   "name": "N11 K-P2-1 1.1 写明 STROBE 适用条目 31 项全部报告、核对清单随补充材料提交",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M12 P2-2 1.1 引用补充材料表 S1（STROBE 13c）",
+   "group": "N",
+   "name": "N12 Q-P2-2 图注与表 1 注统一 working face/FACE、last open crosscut/LAST OPEN CROSSCUT、intersections/INTERSECTION",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M13 P2-3/P2-4 S5/S8 动机与小基数提示",
+   "group": "N",
+   "name": "N13 v3→v4 数字 token 差异与预期一致（新增 CI、Fisher p、煤矿分层数与日期，未改任何主结果数值）",
+   "status": "PASS",
+   "detail": "rem={'3': 1, '3.96': 1} add={'4': 1, '06': 1, '2.65': 3, '1.53': 3, '1.94': 3, '1.92': 3, '95': 6, '2': 2, '26': 1, '0.1590': 2, '5': 2, '12': 1, '3.5': 1, '2026': 1, '31': 1, '1.352': 3, '1.970': 3, '3.75': 1, '0.721': 2, '0.984': 2, '0.1643': 1, '0.846': 1, '1.535': 1, '1.000': 3, '0.752': 1, '1.546': 1, '0.636': 1, '1.629': 1, '256': 1}"
+  },
+  {
+   "group": "N",
+   "name": "N14 STROBE 清单已对齐 v4（文件名、字节与 SHA-256 正确，Reported 31/31）",
    "status": "PASS",
    "detail": ""
   },
   {
-   "group": "M",
-   "name": "M14 v2→v3 数字 token 差异仅来自摘要压缩与方法缺失名称（无结果数值改动）",
-   "status": "PASS",
-   "detail": "rem={'2': 3, '2005': 1, '2024': 2, '2000': 1, '95': 1, '36.62': 1, '33.80': 1, '32.99': 1, '26.80': 1, '1.525': 2, '200000': 1, '2.78': 1, '07': 1, '1.98': 1, '35': 1} add={'3': 1, '1': 1, '5': 1, '01': 1, '04': 1}"
-  },
-  {
-   "group": "M",
-   "name": "M15 STROBE 清单已对齐 v3 且 13c 闭合为 Reported 31/31",
+   "group": "N",
+   "name": "N15 Numbers_traceability 与 Revision_notes_v4 已对齐 v4（SHA 12410310）",
    "status": "PASS",
    "detail": ""
   }

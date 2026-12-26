@@ -1,7 +1,7 @@
 # 质量门禁报告（paper_quality_gate）
 
 目录：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-MSHA地下位置方法
-时间：2026-12-26 16:57
+时间：2026-12-26 17:24
 
 - 创新性：40/40
 - 学术性：30/30

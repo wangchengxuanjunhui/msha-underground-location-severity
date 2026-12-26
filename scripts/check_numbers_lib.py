@@ -22,6 +22,7 @@ MINUS = "\u2212"
 V1 = S3 / "Manuscript_zh_v1_中国安全科学学报.md"
 V2 = S3 / "Manuscript_zh_v2_中国安全科学学报.md"
 V3 = S3 / "Manuscript_zh_v3_中国安全科学学报.md"
+V4 = S3 / "Manuscript_zh_v4_中国安全科学学报.md"
 
 
 def sha256(p):
@@ -81,7 +82,7 @@ LOC_CN = {
 }
 
 
-def run_checks(md_path, include_v2=False, version="v1", include_v3=False):
+def run_checks(md_path, include_v2=False, version="v1", include_v3=False, include_v4=False):
     text = Path(md_path).read_text(encoding="utf-8")
     t = ns(text)
     lines = text.splitlines()
@@ -329,13 +330,22 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False):
         "")
 
     # ================= D. Table 3 =================
-    panel_a = {
-        "INTERSECTION": "| INTERSECTION | 157 | 2.58 | 1.632 | 2.78e-07 | 1.39e-06 |",
-        "LAST OPEN CROSSCUT": "| LAST OPEN CROSSCUT | 303 | 1.33 | 0.843 | 0.0308 | 0.1538 |",
-        "VERTICAL SHAFT": "| VERTICAL SHAFT | 49 | 1.80 | 1.140 | 0.389 | 1.000 |",
-        "SLOPE/INCLINED SHAFT": "| SLOPE/INCLINED SHAFT | 32 | 1.70 | 1.078 | 0.681 | 1.000 |",
-        "UNDERGROUND SHOP/OFFICE": "| UNDERGROUND SHOP/OFFICE | 18 | 1.61 | 1.018 | 0.942 | 1.000 |",
-    }
+    if version == "v4":
+        panel_a = {
+            "INTERSECTION": "| INTERSECTION | 157 | 2.58 | 1.632（1.352—1.970） | 2.78e-07 | 3.75e-06 | 1.39e-06 |",
+            "LAST OPEN CROSSCUT": "| LAST OPEN CROSSCUT | 303 | 1.33 | 0.843（0.721—0.984） | 0.0308 | 0.1643 | 0.1538 |",
+            "VERTICAL SHAFT": "| VERTICAL SHAFT | 49 | 1.80 | 1.140（0.846—1.535） | 0.389 | 1.000 | 1.000 |",
+            "SLOPE/INCLINED SHAFT": "| SLOPE/INCLINED SHAFT | 32 | 1.70 | 1.078（0.752—1.546） | 0.681 | 1.000 | 1.000 |",
+            "UNDERGROUND SHOP/OFFICE": "| UNDERGROUND SHOP/OFFICE | 18 | 1.61 | 1.018（0.636—1.629） | 0.942 | 1.000 | 1.000 |",
+        }
+    else:
+        panel_a = {
+            "INTERSECTION": "| INTERSECTION | 157 | 2.58 | 1.632 | 2.78e-07 | 1.39e-06 |",
+            "LAST OPEN CROSSCUT": "| LAST OPEN CROSSCUT | 303 | 1.33 | 0.843 | 0.0308 | 0.1538 |",
+            "VERTICAL SHAFT": "| VERTICAL SHAFT | 49 | 1.80 | 1.140 | 0.389 | 1.000 |",
+            "SLOPE/INCLINED SHAFT": "| SLOPE/INCLINED SHAFT | 32 | 1.70 | 1.078 | 0.681 | 1.000 |",
+            "UNDERGROUND SHOP/OFFICE": "| UNDERGROUND SHOP/OFFICE | 18 | 1.61 | 1.018 | 0.942 | 1.000 |",
+        }
     pw = {x["location"]: x for x in res["severe_tests"]["pairwise_vs_face_5_main"]}
     ok_a = True
     for loc, row in panel_a.items():
@@ -566,7 +576,16 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False):
             missing.append(n2)
     add("H", "H1 中文摘要全部数字在正文或英文摘要中复现", not missing, str(missing))
 
-    if version == "v3":
+    if version == "v4":
+        add("H", "H2 摘要结论限定六类主要位置、非暴露调整风险差异与煤矿驱动限定",
+            "【结论】井下伤害计数集中于近工作面，六类主要位置中交叉点严重与死亡占比最高，该错位主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零差异（1.94%对1.92%）。位置层无工时分母，错位为计数构成与严重占比构成对比，非暴露调整风险差异。" in text,
+            "")
+        add("H", "H3 英文摘要结论含 among the six main locations、coal-driven 与 near zero in metal/non-metal",
+            "among the six main locations" in text and "not an exposure-adjusted risk difference" in text
+            and "mainly coal-driven" in text and "near zero in metal/non-metal mines" in text
+            and "interaction p=0.1590" in text,
+            "")
+    elif version == "v3":
         add("H", "H2 摘要结论限定六类主要位置并写明非暴露调整风险差异",
             "【结论】井下伤害计数集中于近工作面，六类主要位置中交叉点严重占比与死亡占比最高。位置层无工时分母，结果为描述性负担指标，错位仅为计数构成与严重占比构成的对比，非暴露调整风险差异。" in text,
             "")
@@ -731,7 +750,10 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False):
     # ================= J. abstract & structure =================
     zh_nonws = len(re.sub(r"\s", "", zh_abs))
     zh_cn = len(re.findall(r"[\u4e00-\u9fff]", zh_abs))
-    if version == "v3":
+    if version == "v4":
+        exp_zh = (415, 227)
+        exp_en = 303
+    elif version == "v3":
         exp_zh = (407, 231)
         exp_en = 296
     elif version == "v2":
@@ -919,6 +941,124 @@ def run_checks(md_path, include_v2=False, version="v1", include_v3=False):
             "Manuscript_zh_v3_中国安全科学学报.md" in strobe_txt
             and "已报告（Reported） | 31 | 100%" in strobe_txt
             and "| **部分** |" not in strobe_txt,
+            "")
+
+    # ================= N. v4-specific (Gate B v3 revisions) =================
+    if include_v4:
+        v3_sha = sha256(V3)
+        v4_sha = sha256(V4)
+        add("N", "N1 v3 原稿未改（43,323 字节，SHA-256 579598cd…300058）",
+            V3.exists() and V3.stat().st_size == 43323
+            and v3_sha == "579598cd5650da0f1b7fccbe89cca8df434345369c1e88bed23b1e9bdf300058",
+            v3_sha)
+        add("N", "N2 v4 文件 44,874 字节、297 行、SHA-256 12410310…385d3",
+            V4.exists() and V4.stat().st_size == 44874 and v4_sha.startswith("12410310")
+            and v4_sha == "124103101cc288fb9e582f4b869c7e048adfc199615fc76b44154cce014385d3",
+            f"{V4.stat().st_size if V4.exists() else 0} {v4_sha}")
+        v3_lines = V3.read_text(encoding="utf-8").splitlines()
+        v4_lines = Path(md_path).read_text(encoding="utf-8").splitlines()
+        changed = [i + 1 for i, (a, b) in enumerate(zip(v3_lines, v4_lines)) if a != b]
+        add("N", "N3 v3→v4 仅改 20 行：1、23、29、35、41、47、89、93、135—141、154、236、242、293、295",
+            changed == [1, 23, 29, 35, 41, 47, 89, 93, 135, 136, 137, 138, 139, 140, 141, 154, 236, 242, 293, 295],
+            str(changed))
+        add("N", "N4 D-P1-1 摘要、结论第 2) 条与英文摘要补煤矿驱动限定与金属非金属接近零差异",
+            "该错位主要由煤矿驱动（煤矿交叉点 2.65% 对工作面 1.53%，金属非金属 1.94% 对 1.92%，交互 p=0.1590），在金属非金属中接近零差异" in text
+            and "该错位主要见于煤矿（交叉点2.65%对工作面1.53%），金属非金属接近零差异（1.94%对1.92%）" in text
+            and "this excess was mainly coal-driven (2.65% vs 1.53% at the face) and near zero in metal/non-metal mines (1.94% vs 1.92%; interaction p=0.1590)" in text,
+            "")
+        add("N", "N5 K-P1-2 引言末段补中国矿山事故统计作业地点与作业方式口径程序性参照句",
+            "MSHA 的位置与采矿方法字段口径也可为国内矿山事故统计按作业地点与作业方式分解提供程序性参照，具体映射边界见 3.5 节" in text
+            and "本文不作数值外推与发生率比较" in text,
+            "")
+        pw4 = {x["location"]: x for x in res["severe_tests"]["pairwise_vs_face_5_main"]}
+        fisher_ok = (
+            f"{pw4['INTERSECTION']['p_fisher_bonferroni_5']:.2e}" == "3.75e-06"
+            and round(pw4["LAST OPEN CROSSCUT"]["p_fisher_bonferroni_5"], 4) == 0.1643
+            and all(pw4[k]["p_fisher_bonferroni_5"] == 1.0 for k in ["VERTICAL SHAFT", "SLOPE/INCLINED SHAFT", "UNDERGROUND SHOP/OFFICE"])
+        )
+        add("N", "N6 K-P1-3 表 3 Panel A 新增 Fisher 校正 p 列并取阶段 2 结果全 5 类数值",
+            fisher_ok
+            and "| 位置 | 严重/例 | 严重占比/% | 严重占比比（95% CI，对工作面） | 2×2 卡方 p | Fisher 校正 p | Bonferroni p |" in text
+            and "| INTERSECTION | 157 | 2.58 | 1.632（1.352—1.970） | 2.78e-07 | 3.75e-06 | 1.39e-06 |" in text
+            and "| LAST OPEN CROSSCUT | 303 | 1.33 | 0.843（0.721—0.984） | 0.0308 | 0.1643 | 0.1538 |" in text
+            and "| VERTICAL SHAFT | 49 | 1.80 | 1.140（0.846—1.535） | 0.389 | 1.000 | 1.000 |" in text
+            and "| SLOPE/INCLINED SHAFT | 32 | 1.70 | 1.078（0.752—1.546） | 0.681 | 1.000 | 1.000 |" in text
+            and "| UNDERGROUND SHOP/OFFICE | 18 | 1.61 | 1.018（0.636—1.629） | 0.942 | 1.000 | 1.000 |" in text,
+            "")
+        # D-P2-1 Katz log interval recomputation from stage 2 counts
+        face = {r["location"]: r for r in res["primary_location_table"]}["FACE"]
+        katz = {}
+        for loc, e in pw4.items():
+            a = e["severe_01_02"]; n = e["n"]; b = face["severe_01_02"]; n2 = face["n"]
+            rr = (a / n) / (b / n2)
+            se = math.sqrt(1 / a - 1 / n + 1 / b - 1 / n2)
+            lo = math.exp(math.log(rr) - 1.96 * se)
+            hi = math.exp(math.log(rr) + 1.96 * se)
+            katz[loc] = (round(rr, 3), round(lo, 3), round(hi, 3))
+        katz_ok = (katz["INTERSECTION"] == (1.632, 1.352, 1.97)
+                   and katz["LAST OPEN CROSSCUT"] == (0.843, 0.721, 0.984)
+                   and katz["VERTICAL SHAFT"] == (1.14, 0.846, 1.535)
+                   and katz["SLOPE/INCLINED SHAFT"] == (1.078, 0.752, 1.546)
+                   and katz["UNDERGROUND SHOP/OFFICE"] == (1.018, 0.636, 1.629))
+        add("N", "N7 D-P2-1 严重占比比 Katz 95% CI 由阶段 2 计数复算并写入表 3、2.2 与结论",
+            katz_ok
+            and "95% CI 1.352 至 1.970" in text and "95% CI 0.721 至 0.984" in text
+            and "严重占比比的 95% CI 按 Katz 对数区间计算" in text
+            and "表 3 Panel A 列出主比较结果、Fisher 校正 p 与严重占比比的 Katz 95% 置信区间" in text,
+            str(katz))
+        manifest_path = SRC / "public_repo_msha" / "docs" / "data_manifest.md"
+        manifest_ok = manifest_path.exists()
+        if manifest_ok:
+            mtxt = manifest_path.read_text(encoding="utf-8")
+            m_hashes = re.findall(r"([0-9a-f]{40,64})", mtxt)
+            exp_hashes = [sha256(S2 / "location_primary_table.csv"), sha256(S2 / "results_stage2.json")]
+            manifest_ok = all(h in mtxt for h in exp_hashes) and len(m_hashes) >= 10
+        add("N", "N8 D-P2-2 数据与代码可用性补缓存下载日期与仓库 docs/data_manifest.md SHA-256 清单",
+            "本地只读缓存下载日期为 2026-12-26" in text
+            and "仓库 docs/data_manifest.md 给出数据与结果文件的 SHA-256 清单" in text
+            and manifest_ok,
+            str(manifest_path))
+        add("N", "N9 D-P2-3 2.2 与表 3 注补 Cramér V 效应量解释（大样本 p 值不宜过读）",
+            "两个 Cramér V 均较小，大样本下统计显著不等于关联强度大，p 值不宜过度解读" in text
+            and "Cramér V 较小，提示大样本下 p 值不宜过度解读" in text,
+            "")
+        add("N", "N10 D-P2-4 「国年」全部改为「年度」，保留「年度-位置」",
+            "国年" not in text and "按年度连接" in text
+            and "以年度与年度-位置为分析单元" in text,
+            f"国年={text.count('国年')}")
+        add("N", "N11 K-P2-1 1.1 写明 STROBE 适用条目 31 项全部报告、核对清单随补充材料提交",
+            "按 STROBE 声明的适用条目 31 项已全部报告，核对清单随补充材料提交" in text,
+            "")
+        cap_new = [l for l in lines if l.startswith("**Figure 1**") or l.startswith("**Figure 2**")]
+        add("N", "N12 Q-P2-2 图注与表 1 注统一 working face/FACE、last open crosscut/LAST OPEN CROSSCUT、intersections/INTERSECTION",
+            all("(FACE)" in l for l in cap_new) and all("(LAST OPEN CROSSCUT)" in l for l in cap_new)
+            and all("(INTERSECTION)" in l for l in cap_new)
+            and "英文表头与图注中的 LAST OPEN CROSSCUT、FACE、INTERSECTION 分别对应最后开放横川（last open crosscut）、工作面（working face）与交叉点（intersection）" in text,
+            "")
+        t_re = re.compile(r"\d+(?:\.\d+)?")
+        c3 = Counter(t_re.findall(V3.read_text(encoding="utf-8").replace(" ", "")))
+        c4 = Counter(t_re.findall(text.replace(" ", "")))
+        rem = dict(c3 - c4); add_ = dict(c4 - c3)
+        exp_rem = {"3": 1, "3.96": 1}
+        exp_add = {"4": 1, "06": 1, "2.65": 3, "1.53": 3, "1.94": 3, "1.92": 3, "95": 6, "2": 2, "26": 1,
+                   "0.1590": 2, "5": 2, "12": 1, "3.5": 1, "2026": 1, "31": 1, "1.352": 3, "1.970": 3,
+                   "3.75": 1, "0.721": 2, "0.984": 2, "0.1643": 1, "0.846": 1, "1.535": 1, "1.000": 3,
+                   "0.752": 1, "1.546": 1, "0.636": 1, "1.629": 1, "256": 1}
+        add("N", "N13 v3→v4 数字 token 差异与预期一致（新增 CI、Fisher p、煤矿分层数与日期，未改任何主结果数值）",
+            rem == exp_rem and add_ == exp_add,
+            f"rem={rem} add={add_}")
+        strobe_txt = (S3 / "STROBE清单_中文核对版.md").read_text(encoding="utf-8")
+        add("N", "N14 STROBE 清单已对齐 v4（文件名、字节与 SHA-256 正确，Reported 31/31）",
+            "Manuscript_zh_v4_中国安全科学学报.md" in strobe_txt
+            and "44,874" in strobe_txt and "12410310" in strobe_txt
+            and "已报告（Reported） | 31 | 100%" in strobe_txt
+            and "| **部分** |" not in strobe_txt,
+            "")
+        nt = (S3 / "Numbers_traceability.md").read_text(encoding="utf-8")
+        rev4 = (S3 / "Revision_notes_v4.md").read_text(encoding="utf-8") if (S3 / "Revision_notes_v4.md").exists() else ""
+        add("N", "N15 Numbers_traceability 与 Revision_notes_v4 已对齐 v4（SHA 12410310）",
+            "Manuscript_zh_v4_中国安全科学学报.md" in nt and "12410310" in nt
+            and "Manuscript_zh_v4_中国安全科学学报.md" in rev4 and "12410310" in rev4,
             "")
 
     return checks
