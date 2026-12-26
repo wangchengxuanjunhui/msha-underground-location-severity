@@ -1,0 +1,2384 @@
+{
+ "study": "round-016 candidate 1: MSHA underground mine injury location and mining method, 2000-2024",
+ "definitions": {
+  "injury": "DEGREE_INJURY_CD in 01-07,10",
+  "severe": "DEGREE_INJURY_CD in 01,02",
+  "underground": "SUBUNIT == UNDERGROUND (SUBUNIT_CD 01)",
+  "primary_window": "2005-2024 (position composition); 2000-2024 (rate trend)",
+  "location_denominator": "no location-specific hours denominator; shares and within-location severity only"
+ },
+ "sample_flow": {
+  "accidents_2000_2024": 265442,
+  "injuries_2000_2024": 232721,
+  "underground_2000_2024": 78451,
+  "primary_underground_2005_2024": 55221,
+  "primary_severe": 893,
+  "primary_fatal": 313,
+  "primary_coal": 47304,
+  "primary_metal": 7917,
+  "severe_pct": 1.62,
+  "fatal_pct": 0.57,
+  "severe_ci95_pct": [
+   1.52,
+   1.73
+  ],
+  "fatal_ci95_pct": [
+   0.51,
+   0.63
+  ]
+ },
+ "primary_location_table": [
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "n": 22765,
+   "share_pct": 41.23,
+   "share_ci95_low": 40.82,
+   "share_ci95_high": 41.64,
+   "severe_01_02": 303,
+   "severe_pct": 1.33,
+   "severe_ci95_low": 1.19,
+   "severe_ci95_high": 1.49,
+   "fatal_01": 111,
+   "fatal_pct": 0.49,
+   "fatal_ci95_low": 0.41,
+   "fatal_ci95_high": 0.59,
+   "coal_n": 20011,
+   "coal_pct": 87.9,
+   "metal_n": 2754,
+   "metal_pct": 12.1,
+   "y2005": 1851,
+   "y2015": 1113,
+   "y2024": 503,
+   "change_2005_2024_pct": "-72.8"
+  },
+  {
+   "location": "FACE",
+   "n": 20579,
+   "share_pct": 37.27,
+   "share_ci95_low": 36.86,
+   "share_ci95_high": 37.67,
+   "severe_01_02": 325,
+   "severe_pct": 1.58,
+   "severe_ci95_low": 1.42,
+   "severe_ci95_high": 1.76,
+   "fatal_01": 97,
+   "fatal_pct": 0.47,
+   "fatal_ci95_low": 0.39,
+   "fatal_ci95_high": 0.57,
+   "coal_n": 18189,
+   "coal_pct": 88.39,
+   "metal_n": 2390,
+   "metal_pct": 11.61,
+   "y2005": 1551,
+   "y2015": 827,
+   "y2024": 663,
+   "change_2005_2024_pct": "-57.3"
+  },
+  {
+   "location": "INTERSECTION",
+   "n": 6091,
+   "share_pct": 11.03,
+   "share_ci95_low": 10.77,
+   "share_ci95_high": 11.29,
+   "severe_01_02": 157,
+   "severe_pct": 2.58,
+   "severe_ci95_low": 2.21,
+   "severe_ci95_high": 3.01,
+   "fatal_01": 71,
+   "fatal_pct": 1.17,
+   "fatal_ci95_low": 0.93,
+   "fatal_ci95_high": 1.47,
+   "coal_n": 5474,
+   "coal_pct": 89.87,
+   "metal_n": 617,
+   "metal_pct": 10.13,
+   "y2005": 428,
+   "y2015": 242,
+   "y2024": 262,
+   "change_2005_2024_pct": "-38.8"
+  },
+  {
+   "location": "VERTICAL SHAFT",
+   "n": 2722,
+   "share_pct": 4.93,
+   "share_ci95_low": 4.75,
+   "share_ci95_high": 5.11,
+   "severe_01_02": 49,
+   "severe_pct": 1.8,
+   "severe_ci95_low": 1.36,
+   "severe_ci95_high": 2.37,
+   "fatal_01": 20,
+   "fatal_pct": 0.73,
+   "fatal_ci95_low": 0.48,
+   "fatal_ci95_high": 1.13,
+   "coal_n": 1743,
+   "coal_pct": 64.03,
+   "metal_n": 979,
+   "metal_pct": 35.97,
+   "y2005": 93,
+   "y2015": 168,
+   "y2024": 77,
+   "change_2005_2024_pct": "-17.2"
+  },
+  {
+   "location": "SLOPE/INCLINED SHAFT",
+   "n": 1879,
+   "share_pct": 3.4,
+   "share_ci95_low": 3.25,
+   "share_ci95_high": 3.56,
+   "severe_01_02": 32,
+   "severe_pct": 1.7,
+   "severe_ci95_low": 1.21,
+   "severe_ci95_high": 2.39,
+   "fatal_01": 11,
+   "fatal_pct": 0.59,
+   "fatal_ci95_low": 0.33,
+   "fatal_ci95_high": 1.05,
+   "coal_n": 1419,
+   "coal_pct": 75.52,
+   "metal_n": 460,
+   "metal_pct": 24.48,
+   "y2005": 89,
+   "y2015": 101,
+   "y2024": 81,
+   "change_2005_2024_pct": "-9.0"
+  },
+  {
+   "location": "UNDERGROUND SHOP/OFFICE",
+   "n": 1120,
+   "share_pct": 2.03,
+   "share_ci95_low": 1.91,
+   "share_ci95_high": 2.15,
+   "severe_01_02": 18,
+   "severe_pct": 1.61,
+   "severe_ci95_low": 1.02,
+   "severe_ci95_high": 2.53,
+   "fatal_01": 3,
+   "fatal_pct": 0.27,
+   "fatal_ci95_low": 0.09,
+   "fatal_ci95_high": 0.78,
+   "coal_n": 415,
+   "coal_pct": 37.05,
+   "metal_n": 705,
+   "metal_pct": 62.95,
+   "y2005": 83,
+   "y2015": 55,
+   "y2024": 44,
+   "change_2005_2024_pct": "-47.0"
+  },
+  {
+   "location": "OTHER",
+   "n": 46,
+   "share_pct": 0.08,
+   "share_ci95_low": 0.06,
+   "share_ci95_high": 0.11,
+   "severe_01_02": 6,
+   "severe_pct": 13.04,
+   "severe_ci95_low": 6.12,
+   "severe_ci95_high": 25.67,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "fatal_ci95_low": 0.0,
+   "fatal_ci95_high": 7.71,
+   "coal_n": 37,
+   "coal_pct": 80.43,
+   "metal_n": 9,
+   "metal_pct": 19.57,
+   "y2005": 3,
+   "y2015": 0,
+   "y2024": 0,
+   "change_2005_2024_pct": "-100.0"
+  },
+  {
+   "location": "NOT MARKED",
+   "n": 19,
+   "share_pct": 0.03,
+   "share_ci95_low": 0.02,
+   "share_ci95_high": 0.05,
+   "severe_01_02": 3,
+   "severe_pct": 15.79,
+   "severe_ci95_low": 5.52,
+   "severe_ci95_high": 37.57,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "fatal_ci95_low": 0.0,
+   "fatal_ci95_high": 16.82,
+   "coal_n": 16,
+   "coal_pct": 84.21,
+   "metal_n": 3,
+   "metal_pct": 15.79,
+   "y2005": 4,
+   "y2015": 0,
+   "y2024": 0,
+   "change_2005_2024_pct": "-100.0"
+  }
+ ],
+ "primary_total": {
+  "location": "TOTAL",
+  "n": 55221,
+  "share_pct": 100.0,
+  "share_ci95_low": 100.0,
+  "share_ci95_high": 100.0,
+  "severe_01_02": 893,
+  "severe_pct": 1.62,
+  "severe_ci95_low": 1.52,
+  "severe_ci95_high": 1.73,
+  "fatal_01": 313,
+  "fatal_pct": 0.57,
+  "fatal_ci95_low": 0.51,
+  "fatal_ci95_high": 0.63,
+  "coal_n": 47304,
+  "coal_pct": 85.66,
+  "metal_n": 7917,
+  "metal_pct": 14.34,
+  "y2005": 4102,
+  "y2015": 2506,
+  "y2024": 1630,
+  "change_2005_2024_pct": "-60.3"
+ },
+ "primary_method_table": [
+  {
+   "method": "Continuous Mining",
+   "n": 34956,
+   "share_pct": 63.3,
+   "share_ci95_low": 62.9,
+   "share_ci95_high": 63.7,
+   "severe_01_02": 534,
+   "severe_pct": 1.53,
+   "severe_ci95_low": 1.4,
+   "severe_ci95_high": 1.66,
+   "fatal_01": 168,
+   "fatal_pct": 0.48,
+   "y2005": 2607,
+   "y2015": 1588,
+   "y2024": 967,
+   "change_2005_2024_pct": "-62.9"
+  },
+  {
+   "method": "Longwall",
+   "n": 8243,
+   "share_pct": 14.93,
+   "share_ci95_low": 14.63,
+   "share_ci95_high": 15.23,
+   "severe_01_02": 139,
+   "severe_pct": 1.69,
+   "severe_ci95_low": 1.43,
+   "severe_ci95_high": 1.99,
+   "fatal_01": 49,
+   "fatal_pct": 0.59,
+   "y2005": 418,
+   "y2015": 403,
+   "y2024": 343,
+   "change_2005_2024_pct": "-17.9"
+  },
+  {
+   "method": "Conventional Stoping",
+   "n": 4467,
+   "share_pct": 8.09,
+   "share_ci95_low": 7.86,
+   "share_ci95_high": 8.32,
+   "severe_01_02": 85,
+   "severe_pct": 1.9,
+   "severe_ci95_low": 1.54,
+   "severe_ci95_high": 2.35,
+   "fatal_01": 37,
+   "fatal_pct": 0.83,
+   "y2005": 259,
+   "y2015": 230,
+   "y2024": 182,
+   "change_2005_2024_pct": "-29.7"
+  },
+  {
+   "method": "Other",
+   "n": 3728,
+   "share_pct": 6.75,
+   "share_ci95_low": 6.54,
+   "share_ci95_high": 6.96,
+   "severe_01_02": 69,
+   "severe_pct": 1.85,
+   "severe_ci95_low": 1.47,
+   "severe_ci95_high": 2.34,
+   "fatal_01": 28,
+   "fatal_pct": 0.75,
+   "y2005": 197,
+   "y2015": 216,
+   "y2024": 123,
+   "change_2005_2024_pct": "-37.6"
+  },
+  {
+   "method": "NO VALUE FOUND",
+   "n": 3332,
+   "share_pct": 6.03,
+   "share_ci95_low": 5.84,
+   "share_ci95_high": 6.24,
+   "severe_01_02": 55,
+   "severe_pct": 1.65,
+   "severe_ci95_low": 1.27,
+   "severe_ci95_high": 2.14,
+   "fatal_01": 23,
+   "fatal_pct": 0.69,
+   "y2005": 588,
+   "y2015": 47,
+   "y2024": 4,
+   "change_2005_2024_pct": "-99.3"
+  },
+  {
+   "method": "Caving",
+   "n": 240,
+   "share_pct": 0.43,
+   "share_ci95_low": 0.38,
+   "share_ci95_high": 0.49,
+   "severe_01_02": 9,
+   "severe_pct": 3.75,
+   "severe_ci95_low": 1.99,
+   "severe_ci95_high": 6.97,
+   "fatal_01": 7,
+   "fatal_pct": 2.92,
+   "y2005": 15,
+   "y2015": 10,
+   "y2024": 3,
+   "change_2005_2024_pct": "-80.0"
+  },
+  {
+   "method": "Hand",
+   "n": 218,
+   "share_pct": 0.39,
+   "share_ci95_low": 0.35,
+   "share_ci95_high": 0.45,
+   "severe_01_02": 2,
+   "severe_pct": 0.92,
+   "severe_ci95_low": 0.25,
+   "severe_ci95_high": 3.28,
+   "fatal_01": 1,
+   "fatal_pct": 0.46,
+   "y2005": 17,
+   "y2015": 12,
+   "y2024": 6,
+   "change_2005_2024_pct": "-64.7"
+  },
+  {
+   "method": "Shortwall",
+   "n": 37,
+   "share_pct": 0.07,
+   "share_ci95_low": 0.05,
+   "share_ci95_high": 0.09,
+   "severe_01_02": 0,
+   "severe_pct": 0.0,
+   "severe_ci95_low": 0.0,
+   "severe_ci95_high": 9.41,
+   "fatal_01": 0,
+   "fatal_pct": 0.0,
+   "y2005": 1,
+   "y2015": 0,
+   "y2024": 2,
+   "change_2005_2024_pct": "100.0"
+  }
+ ],
+ "severe_tests": {
+  "all_8_locations": {
+   "chi2": 109.613,
+   "df": 7,
+   "p": 1.1047509715806952e-20,
+   "cramer_v": 0.0446,
+   "n": 55221,
+   "min_expected": 0.307
+  },
+  "excl_other_not_marked_6": {
+   "chi2": 48.228,
+   "df": 5,
+   "p": 3.1909091952114633e-09,
+   "cramer_v": 0.0296,
+   "n": 55156,
+   "min_expected": 17.951
+  },
+  "pairwise_vs_face_5_main": [
+   {
+    "location": "LAST OPEN CROSSCUT",
+    "n": 22765,
+    "severe_01_02": 303,
+    "severe_pct": 1.33,
+    "face_severe_pct": 1.58,
+    "risk_ratio_vs_face": 0.843,
+    "chi2_p": 0.030757431282976557,
+    "fisher_p": 0.03285079919811128,
+    "p_bonferroni_5": 0.15378715641488278,
+    "p_fisher_bonferroni_5": 0.1642539959905564
+   },
+   {
+    "location": "INTERSECTION",
+    "n": 6091,
+    "severe_01_02": 157,
+    "severe_pct": 2.58,
+    "face_severe_pct": 1.58,
+    "risk_ratio_vs_face": 1.632,
+    "chi2_p": 2.7842242754707867e-07,
+    "fisher_p": 7.501056719711281e-07,
+    "p_bonferroni_5": 1.3921121377353932e-06,
+    "p_fisher_bonferroni_5": 3.7505283598556405e-06
+   },
+   {
+    "location": "VERTICAL SHAFT",
+    "n": 2722,
+    "severe_01_02": 49,
+    "severe_pct": 1.8,
+    "face_severe_pct": 1.58,
+    "risk_ratio_vs_face": 1.14,
+    "chi2_p": 0.3888427985899454,
+    "fisher_p": 0.3725332460789281,
+    "p_bonferroni_5": 1.0,
+    "p_fisher_bonferroni_5": 1.0
+   },
+   {
+    "location": "SLOPE/INCLINED SHAFT",
+    "n": 1879,
+    "severe_01_02": 32,
+    "severe_pct": 1.7,
+    "face_severe_pct": 1.58,
+    "risk_ratio_vs_face": 1.078,
+    "chi2_p": 0.6813934799546015,
+    "fisher_p": 0.6309329399267246,
+    "p_bonferroni_5": 1.0,
+    "p_fisher_bonferroni_5": 1.0
+   },
+   {
+    "location": "UNDERGROUND SHOP/OFFICE",
+    "n": 1120,
+    "severe_01_02": 18,
+    "severe_pct": 1.61,
+    "face_severe_pct": 1.58,
+    "risk_ratio_vs_face": 1.018,
+    "chi2_p": 0.9419611861853436,
+    "fisher_p": 0.9019782271761654,
+    "p_bonferroni_5": 1.0,
+    "p_fisher_bonferroni_5": 1.0
+   }
+  ],
+  "pairwise_vs_face_all_7_sensitivity": [
+   {
+    "location": "LAST OPEN CROSSCUT",
+    "risk_ratio_vs_face": 0.843,
+    "chi2_p": 0.030757431282976557,
+    "p_bonferroni_7": 0.2153020189808359,
+    "fisher_p": 0.03285079919811128,
+    "p_fisher_bonferroni_7": 0.22995559438677893
+   },
+   {
+    "location": "INTERSECTION",
+    "risk_ratio_vs_face": 1.632,
+    "chi2_p": 2.7842242754707867e-07,
+    "p_bonferroni_7": 1.9489569928295508e-06,
+    "fisher_p": 7.501056719711281e-07,
+    "p_fisher_bonferroni_7": 5.250739703797897e-06
+   },
+   {
+    "location": "VERTICAL SHAFT",
+    "risk_ratio_vs_face": 1.14,
+    "chi2_p": 0.3888427985899454,
+    "p_bonferroni_7": 1.0,
+    "fisher_p": 0.3725332460789281,
+    "p_fisher_bonferroni_7": 1.0
+   },
+   {
+    "location": "SLOPE/INCLINED SHAFT",
+    "risk_ratio_vs_face": 1.078,
+    "chi2_p": 0.6813934799546015,
+    "p_bonferroni_7": 1.0,
+    "fisher_p": 0.6309329399267246,
+    "p_fisher_bonferroni_7": 1.0
+   },
+   {
+    "location": "UNDERGROUND SHOP/OFFICE",
+    "risk_ratio_vs_face": 1.018,
+    "chi2_p": 0.9419611861853436,
+    "p_bonferroni_7": 1.0,
+    "fisher_p": 0.9019782271761654,
+    "p_fisher_bonferroni_7": 1.0
+   },
+   {
+    "location": "OTHER",
+    "risk_ratio_vs_face": 8.259,
+    "chi2_p": 6.383966834879277e-10,
+    "p_bonferroni_7": 4.468776784415494e-09,
+    "fisher_p": 8.904215734277698e-05,
+    "p_fisher_bonferroni_7": 0.0006232951013994389
+   },
+   {
+    "location": "NOT MARKED",
+    "risk_ratio_vs_face": 9.998,
+    "chi2_p": 7.5826835296194e-07,
+    "p_bonferroni_7": 5.30787847073358e-06,
+    "fisher_p": 0.0032084892392144687,
+    "p_fisher_bonferroni_7": 0.02245942467450128
+   }
+  ],
+  "intersection_vs_face": {
+   "location": "INTERSECTION",
+   "n": 6091,
+   "severe_01_02": 157,
+   "severe_pct": 2.58,
+   "face_severe_pct": 1.58,
+   "risk_ratio_vs_face": 1.632,
+   "chi2_p": 2.7842242754707867e-07,
+   "fisher_p": 7.501056719711281e-07,
+   "p_bonferroni_5": 1.3921121377353932e-06,
+   "p_fisher_bonferroni_5": 3.7505283598556405e-06
+  }
+ },
+ "association_tests": {
+  "location_x_classification_primary": {
+   "chi2": 7655.955,
+   "df": 182,
+   "p": 0.0,
+   "cramer_v": 0.1407,
+   "n": 55221,
+   "min_expected": 0.0
+  },
+  "location_x_method_primary": {
+   "chi2": 7282.36,
+   "df": 49,
+   "p": 0.0,
+   "cramer_v": 0.1373,
+   "n": 55221,
+   "min_expected": 0.013
+  }
+ },
+ "location_x_classification_top20": [
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "HANDLING OF MATERIALS",
+   "n": 7396,
+   "severe_01_02": 95,
+   "fatal_01": 1
+  },
+  {
+   "location": "FACE",
+   "classification": "HANDLING OF MATERIALS",
+   "n": 5369,
+   "severe_01_02": 49,
+   "fatal_01": 1
+  },
+  {
+   "location": "FACE",
+   "classification": "MACHINERY",
+   "n": 3904,
+   "severe_01_02": 122,
+   "fatal_01": 19
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "SLIP OR FALL OF PERSON",
+   "n": 3693,
+   "severe_01_02": 9,
+   "fatal_01": 1
+  },
+  {
+   "location": "FACE",
+   "classification": "FALL OF ROOF OR BACK",
+   "n": 3693,
+   "severe_01_02": 68,
+   "fatal_01": 32
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "HANDTOOLS (NONPOWERED)",
+   "n": 2720,
+   "severe_01_02": 11,
+   "fatal_01": 1
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "POWERED HAULAGE",
+   "n": 2670,
+   "severe_01_02": 83,
+   "fatal_01": 40
+  },
+  {
+   "location": "FACE",
+   "classification": "SLIP OR FALL OF PERSON",
+   "n": 2196,
+   "severe_01_02": 4,
+   "fatal_01": 1
+  },
+  {
+   "location": "INTERSECTION",
+   "classification": "HANDLING OF MATERIALS",
+   "n": 2003,
+   "severe_01_02": 30,
+   "fatal_01": 0
+  },
+  {
+   "location": "FACE",
+   "classification": "HANDTOOLS (NONPOWERED)",
+   "n": 1575,
+   "severe_01_02": 5,
+   "fatal_01": 0
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "MACHINERY",
+   "n": 1253,
+   "severe_01_02": 44,
+   "fatal_01": 15
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "FALL OF ROOF OR BACK",
+   "n": 1239,
+   "severe_01_02": 13,
+   "fatal_01": 10
+  },
+  {
+   "location": "INTERSECTION",
+   "classification": "POWERED HAULAGE",
+   "n": 946,
+   "severe_01_02": 51,
+   "fatal_01": 24
+  },
+  {
+   "location": "FACE",
+   "classification": "POWERED HAULAGE",
+   "n": 945,
+   "severe_01_02": 33,
+   "fatal_01": 11
+  },
+  {
+   "location": "INTERSECTION",
+   "classification": "SLIP OR FALL OF PERSON",
+   "n": 930,
+   "severe_01_02": 1,
+   "fatal_01": 0
+  },
+  {
+   "location": "FACE",
+   "classification": "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL",
+   "n": 873,
+   "severe_01_02": 34,
+   "fatal_01": 26
+  },
+  {
+   "location": "VERTICAL SHAFT",
+   "classification": "HANDLING OF MATERIALS",
+   "n": 867,
+   "severe_01_02": 10,
+   "fatal_01": 0
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "DUST DISEASE OF LUNGS",
+   "n": 837,
+   "severe_01_02": 0,
+   "fatal_01": 0
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "classification": "DISORDERS (REPEATED TRAUMA)",
+   "n": 828,
+   "severe_01_02": 0,
+   "fatal_01": 0
+  },
+  {
+   "location": "INTERSECTION",
+   "classification": "HANDTOOLS (NONPOWERED)",
+   "n": 689,
+   "severe_01_02": 1,
+   "fatal_01": 0
+  }
+ ],
+ "location_x_method_top20": [
+  {
+   "location": "FACE",
+   "method": "Continuous Mining",
+   "n": 15234
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "method": "Continuous Mining",
+   "n": 13295
+  },
+  {
+   "location": "INTERSECTION",
+   "method": "Continuous Mining",
+   "n": 4532
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "method": "Longwall",
+   "n": 3486
+  },
+  {
+   "location": "FACE",
+   "method": "Longwall",
+   "n": 2608
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "method": "Other",
+   "n": 2259
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "method": "NO VALUE FOUND",
+   "n": 2211
+  },
+  {
+   "location": "FACE",
+   "method": "Conventional Stoping",
+   "n": 1552
+  },
+  {
+   "location": "LAST OPEN CROSSCUT",
+   "method": "Conventional Stoping",
+   "n": 1327
+  },
+  {
+   "location": "VERTICAL SHAFT",
+   "method": "Longwall",
+   "n": 1012
+  },
+  {
+   "location": "SLOPE/INCLINED SHAFT",
+   "method": "Continuous Mining",
+   "n": 945
+  },
+  {
+   "location": "INTERSECTION",
+   "method": "Longwall",
+   "n": 788
+  },
+  {
+   "location": "VERTICAL SHAFT",
+   "method": "Conventional Stoping",
+   "n": 621
+  },
+  {
+   "location": "VERTICAL SHAFT",
+   "method": "Continuous Mining",
+   "n": 597
+  },
+  {
+   "location": "FACE",
+   "method": "NO VALUE FOUND",
+   "n": 590
+  },
+  {
+   "location": "FACE",
+   "method": "Other",
+   "n": 455
+  },
+  {
+   "location": "UNDERGROUND SHOP/OFFICE",
+   "method": "Conventional Stoping",
+   "n": 347
+  },
+  {
+   "location": "INTERSECTION",
+   "method": "Conventional Stoping",
+   "n": 329
+  },
+  {
+   "location": "UNDERGROUND SHOP/OFFICE",
+   "method": "Continuous Mining",
+   "n": 322
+  },
+  {
+   "location": "VERTICAL SHAFT",
+   "method": "Other",
+   "n": 313
+  }
+ ],
+ "top_classifications_by_location": {
+  "LAST OPEN CROSSCUT": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 7396,
+    "severe_01_02": 95,
+    "fatal_01": 1
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 3693,
+    "severe_01_02": 9,
+    "fatal_01": 1
+   },
+   {
+    "classification": "HANDTOOLS (NONPOWERED)",
+    "n": 2720,
+    "severe_01_02": 11,
+    "fatal_01": 1
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 2670,
+    "severe_01_02": 83,
+    "fatal_01": 40
+   },
+   {
+    "classification": "MACHINERY",
+    "n": 1253,
+    "severe_01_02": 44,
+    "fatal_01": 15
+   }
+  ],
+  "FACE": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 5369,
+    "severe_01_02": 49,
+    "fatal_01": 1
+   },
+   {
+    "classification": "MACHINERY",
+    "n": 3904,
+    "severe_01_02": 122,
+    "fatal_01": 19
+   },
+   {
+    "classification": "FALL OF ROOF OR BACK",
+    "n": 3693,
+    "severe_01_02": 68,
+    "fatal_01": 32
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 2196,
+    "severe_01_02": 4,
+    "fatal_01": 1
+   },
+   {
+    "classification": "HANDTOOLS (NONPOWERED)",
+    "n": 1575,
+    "severe_01_02": 5,
+    "fatal_01": 0
+   }
+  ],
+  "INTERSECTION": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 2003,
+    "severe_01_02": 30,
+    "fatal_01": 0
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 946,
+    "severe_01_02": 51,
+    "fatal_01": 24
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 930,
+    "severe_01_02": 1,
+    "fatal_01": 0
+   },
+   {
+    "classification": "HANDTOOLS (NONPOWERED)",
+    "n": 689,
+    "severe_01_02": 1,
+    "fatal_01": 0
+   },
+   {
+    "classification": "FALL OF ROOF OR BACK",
+    "n": 482,
+    "severe_01_02": 22,
+    "fatal_01": 13
+   }
+  ],
+  "VERTICAL SHAFT": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 867,
+    "severe_01_02": 10,
+    "fatal_01": 0
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 500,
+    "severe_01_02": 7,
+    "fatal_01": 6
+   },
+   {
+    "classification": "HANDTOOLS (NONPOWERED)",
+    "n": 261,
+    "severe_01_02": 2,
+    "fatal_01": 0
+   },
+   {
+    "classification": "MACHINERY",
+    "n": 244,
+    "severe_01_02": 7,
+    "fatal_01": 0
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 216,
+    "severe_01_02": 11,
+    "fatal_01": 4
+   }
+  ],
+  "SLOPE/INCLINED SHAFT": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 549,
+    "severe_01_02": 10,
+    "fatal_01": 0
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 370,
+    "severe_01_02": 1,
+    "fatal_01": 1
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 258,
+    "severe_01_02": 6,
+    "fatal_01": 5
+   },
+   {
+    "classification": "MACHINERY",
+    "n": 167,
+    "severe_01_02": 7,
+    "fatal_01": 1
+   },
+   {
+    "classification": "HANDTOOLS (NONPOWERED)",
+    "n": 167,
+    "severe_01_02": 1,
+    "fatal_01": 0
+   }
+  ],
+  "UNDERGROUND SHOP/OFFICE": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 443,
+    "severe_01_02": 10,
+    "fatal_01": 0
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 196,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "HANDTOOLS (NONPOWERED)",
+    "n": 190,
+    "severe_01_02": 1,
+    "fatal_01": 0
+   },
+   {
+    "classification": "MACHINERY",
+    "n": 112,
+    "severe_01_02": 3,
+    "fatal_01": 1
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 56,
+    "severe_01_02": 4,
+    "fatal_01": 2
+   }
+  ],
+  "OTHER": [
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 16,
+    "severe_01_02": 4,
+    "fatal_01": 0
+   },
+   {
+    "classification": "DISORDERS (REPEATED TRAUMA)",
+    "n": 8,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "SLIP OR FALL OF PERSON",
+    "n": 6,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 3,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "ALL OTHER OCCUPATIONAL ILLNESSES",
+    "n": 3,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   }
+  ],
+  "NOT MARKED": [
+   {
+    "classification": "DISORDERS (REPEATED TRAUMA)",
+    "n": 8,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "POWERED HAULAGE",
+    "n": 4,
+    "severe_01_02": 2,
+    "fatal_01": 0
+   },
+   {
+    "classification": "DUST DISEASE OF LUNGS",
+    "n": 3,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL",
+    "n": 2,
+    "severe_01_02": 0,
+    "fatal_01": 0
+   },
+   {
+    "classification": "HANDLING OF MATERIALS",
+    "n": 1,
+    "severe_01_02": 1,
+    "fatal_01": 0
+   }
+  ]
+ },
+ "fatal_classification_by_location": {
+  "LAST OPEN CROSSCUT": {
+   "fatal_n": 111,
+   "top": [
+    {
+     "classification": "POWERED HAULAGE",
+     "n": 40,
+     "pct_of_fatal": 36.04
+    },
+    {
+     "classification": "IGNITION OR EXPLOSION OF GAS OR DUST",
+     "n": 17,
+     "pct_of_fatal": 15.32
+    },
+    {
+     "classification": "MACHINERY",
+     "n": 15,
+     "pct_of_fatal": 13.51
+    },
+    {
+     "classification": "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL",
+     "n": 11,
+     "pct_of_fatal": 9.91
+    },
+    {
+     "classification": "FALL OF ROOF OR BACK",
+     "n": 10,
+     "pct_of_fatal": 9.01
+    },
+    {
+     "classification": "FALLING/SLIDING/ROLLING MATERIALS",
+     "n": 4,
+     "pct_of_fatal": 3.6
+    }
+   ]
+  },
+  "FACE": {
+   "fatal_n": 97,
+   "top": [
+    {
+     "classification": "FALL OF ROOF OR BACK",
+     "n": 32,
+     "pct_of_fatal": 32.99
+    },
+    {
+     "classification": "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL",
+     "n": 26,
+     "pct_of_fatal": 26.8
+    },
+    {
+     "classification": "MACHINERY",
+     "n": 19,
+     "pct_of_fatal": 19.59
+    },
+    {
+     "classification": "POWERED HAULAGE",
+     "n": 11,
+     "pct_of_fatal": 11.34
+    },
+    {
+     "classification": "ELECTRICAL",
+     "n": 3,
+     "pct_of_fatal": 3.09
+    },
+    {
+     "classification": "IGNITION OR EXPLOSION OF GAS OR DUST",
+     "n": 2,
+     "pct_of_fatal": 2.06
+    }
+   ]
+  },
+  "INTERSECTION": {
+   "fatal_n": 71,
+   "top": [
+    {
+     "classification": "IGNITION OR EXPLOSION OF GAS OR DUST",
+     "n": 26,
+     "pct_of_fatal": 36.62
+    },
+    {
+     "classification": "POWERED HAULAGE",
+     "n": 24,
+     "pct_of_fatal": 33.8
+    },
+    {
+     "classification": "FALL OF ROOF OR BACK",
+     "n": 13,
+     "pct_of_fatal": 18.31
+    },
+    {
+     "classification": "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL",
+     "n": 4,
+     "pct_of_fatal": 5.63
+    },
+    {
+     "classification": "MACHINERY",
+     "n": 3,
+     "pct_of_fatal": 4.23
+    },
+    {
+     "classification": "ELECTRICAL",
+     "n": 1,
+     "pct_of_fatal": 1.41
+    }
+   ]
+  },
+  "VERTICAL SHAFT": {
+   "fatal_n": 20,
+   "top": [
+    {
+     "classification": "SLIP OR FALL OF PERSON",
+     "n": 6,
+     "pct_of_fatal": 30.0
+    },
+    {
+     "classification": "POWERED HAULAGE",
+     "n": 4,
+     "pct_of_fatal": 20.0
+    },
+    {
+     "classification": "HOISTING",
+     "n": 3,
+     "pct_of_fatal": 15.0
+    },
+    {
+     "classification": "FALL OF ROOF OR BACK",
+     "n": 3,
+     "pct_of_fatal": 15.0
+    },
+    {
+     "classification": "FALLING/SLIDING/ROLLING MATERIALS",
+     "n": 3,
+     "pct_of_fatal": 15.0
+    },
+    {
+     "classification": "ELECTRICAL",
+     "n": 1,
+     "pct_of_fatal": 5.0
+    }
+   ]
+  },
+  "SLOPE/INCLINED SHAFT": {
+   "fatal_n": 11,
+   "top": [
+    {
+     "classification": "POWERED HAULAGE",
+     "n": 5,
+     "pct_of_fatal": 45.45
+    },
+    {
+     "classification": "IGNITION OR EXPLOSION OF GAS OR DUST",
+     "n": 2,
+     "pct_of_fatal": 18.18
+    },
+    {
+     "classification": "SLIP OR FALL OF PERSON",
+     "n": 1,
+     "pct_of_fatal": 9.09
+    },
+    {
+     "classification": "HOISTING",
+     "n": 1,
+     "pct_of_fatal": 9.09
+    },
+    {
+     "classification": "FALL OF ROOF OR BACK",
+     "n": 1,
+     "pct_of_fatal": 9.09
+    },
+    {
+     "classification": "MACHINERY",
+     "n": 1,
+     "pct_of_fatal": 9.09
+    }
+   ]
+  },
+  "UNDERGROUND SHOP/OFFICE": {
+   "fatal_n": 3,
+   "top": [
+    {
+     "classification": "POWERED HAULAGE",
+     "n": 2,
+     "pct_of_fatal": 66.67
+    },
+    {
+     "classification": "MACHINERY",
+     "n": 1,
+     "pct_of_fatal": 33.33
+    }
+   ]
+  },
+  "OTHER": {
+   "fatal_n": 0,
+   "top": []
+  },
+  "NOT MARKED": {
+   "fatal_n": 0,
+   "top": []
+  }
+ },
+ "coal_metal": {
+  "n_coal": 47304,
+  "n_metal": 7917,
+  "location_distribution_test": {
+   "chi2": 3655.177,
+   "df": 7,
+   "p": 0.0,
+   "cramer_v": 0.2573,
+   "n": 55221,
+   "min_expected": 2.724
+  },
+  "coal_locations": {
+   "LAST OPEN CROSSCUT": {
+    "n": 20011,
+    "pct": 42.3
+   },
+   "FACE": {
+    "n": 18189,
+    "pct": 38.45
+   },
+   "INTERSECTION": {
+    "n": 5474,
+    "pct": 11.57
+   },
+   "VERTICAL SHAFT": {
+    "n": 1743,
+    "pct": 3.68
+   },
+   "SLOPE/INCLINED SHAFT": {
+    "n": 1419,
+    "pct": 3.0
+   },
+   "UNDERGROUND SHOP/OFFICE": {
+    "n": 415,
+    "pct": 0.88
+   },
+   "OTHER": {
+    "n": 37,
+    "pct": 0.08
+   },
+   "NOT MARKED": {
+    "n": 16,
+    "pct": 0.03
+   }
+  },
+  "metal_locations": {
+   "LAST OPEN CROSSCUT": {
+    "n": 2754,
+    "pct": 34.79
+   },
+   "FACE": {
+    "n": 2390,
+    "pct": 30.19
+   },
+   "VERTICAL SHAFT": {
+    "n": 979,
+    "pct": 12.37
+   },
+   "UNDERGROUND SHOP/OFFICE": {
+    "n": 705,
+    "pct": 8.9
+   },
+   "INTERSECTION": {
+    "n": 617,
+    "pct": 7.79
+   },
+   "SLOPE/INCLINED SHAFT": {
+    "n": 460,
+    "pct": 5.81
+   },
+   "OTHER": {
+    "n": 9,
+    "pct": 0.11
+   },
+   "NOT MARKED": {
+    "n": 3,
+    "pct": 0.04
+   }
+  },
+  "coal_by_location": {
+   "LAST OPEN CROSSCUT": {
+    "n": 20011,
+    "severe": 263,
+    "severe_pct": 1.31
+   },
+   "FACE": {
+    "n": 18189,
+    "severe": 279,
+    "severe_pct": 1.53
+   },
+   "INTERSECTION": {
+    "n": 5474,
+    "severe": 145,
+    "severe_pct": 2.65
+   },
+   "VERTICAL SHAFT": {
+    "n": 1743,
+    "severe": 23,
+    "severe_pct": 1.32
+   },
+   "SLOPE/INCLINED SHAFT": {
+    "n": 1419,
+    "severe": 22,
+    "severe_pct": 1.55
+   },
+   "UNDERGROUND SHOP/OFFICE": {
+    "n": 415,
+    "severe": 4,
+    "severe_pct": 0.96
+   },
+   "OTHER": {
+    "n": 37,
+    "severe": 5,
+    "severe_pct": 13.51
+   },
+   "NOT MARKED": {
+    "n": 16,
+    "severe": 3,
+    "severe_pct": 18.75
+   }
+  },
+  "metal_by_location": {
+   "LAST OPEN CROSSCUT": {
+    "n": 2754,
+    "severe": 40,
+    "severe_pct": 1.45
+   },
+   "FACE": {
+    "n": 2390,
+    "severe": 46,
+    "severe_pct": 1.92
+   },
+   "INTERSECTION": {
+    "n": 617,
+    "severe": 12,
+    "severe_pct": 1.94
+   },
+   "VERTICAL SHAFT": {
+    "n": 979,
+    "severe": 26,
+    "severe_pct": 2.66
+   },
+   "SLOPE/INCLINED SHAFT": {
+    "n": 460,
+    "severe": 10,
+    "severe_pct": 2.17
+   },
+   "UNDERGROUND SHOP/OFFICE": {
+    "n": 705,
+    "severe": 14,
+    "severe_pct": 1.99
+   },
+   "OTHER": {
+    "n": 9,
+    "severe": 1,
+    "severe_pct": 11.11
+   },
+   "NOT MARKED": {
+    "n": 3,
+    "severe": 0,
+    "severe_pct": 0.0
+   }
+  },
+  "logit_interaction": {
+   "n": 55156,
+   "lr_chi2": 7.95,
+   "df": 5,
+   "p": 0.15899685196052285,
+   "note": "logit severe ~ location * coal/metal, main 6 locations, complete separation not present"
+  }
+ },
+ "ground_control_primary": {
+  "n": 7247,
+  "severe_01_02": 164,
+  "fatal_01": 100,
+  "location": {
+   "FACE": 4566,
+   "LAST OPEN CROSSCUT": 1607,
+   "INTERSECTION": 613,
+   "VERTICAL SHAFT": 257,
+   "SLOPE/INCLINED SHAFT": 184,
+   "UNDERGROUND SHOP/OFFICE": 14,
+   "OTHER": 4,
+   "NOT MARKED": 2
+  },
+  "location_pct": {
+   "FACE": 63.01,
+   "LAST OPEN CROSSCUT": 22.17,
+   "INTERSECTION": 8.46,
+   "VERTICAL SHAFT": 3.55,
+   "SLOPE/INCLINED SHAFT": 2.54,
+   "UNDERGROUND SHOP/OFFICE": 0.19,
+   "OTHER": 0.06,
+   "NOT MARKED": 0.03
+  },
+  "method": {
+   "Continuous Mining": 5186,
+   "Longwall": 770,
+   "NO VALUE FOUND": 482,
+   "Conventional Stoping": 474,
+   "Other": 269,
+   "Hand": 38,
+   "Caving": 25,
+   "Shortwall": 3
+  },
+  "method_pct": {
+   "Continuous Mining": 71.56,
+   "Longwall": 10.63,
+   "NO VALUE FOUND": 6.65,
+   "Conventional Stoping": 6.54,
+   "Other": 3.71,
+   "Hand": 0.52,
+   "Caving": 0.34,
+   "Shortwall": 0.04
+  },
+  "by_year": {
+   "2005": 670,
+   "2006": 627,
+   "2007": 672,
+   "2008": 599,
+   "2009": 504,
+   "2010": 525,
+   "2011": 572,
+   "2012": 429,
+   "2013": 303,
+   "2014": 331,
+   "2015": 260,
+   "2016": 188,
+   "2017": 264,
+   "2018": 252,
+   "2019": 216,
+   "2020": 145,
+   "2021": 169,
+   "2022": 163,
+   "2023": 171,
+   "2024": 187
+  },
+  "trend_loglin_2005_2024": {
+   "slope": -0.086894,
+   "annual_change_pct": -8.323,
+   "ci95_pct": [
+    -9.609,
+    -7.018
+   ],
+   "p": 1.5305887173370942e-10,
+   "r2": 0.9026,
+   "n_years": 20
+  },
+  "by_classification": {
+   "FALL OF ROOF OR BACK": 5762,
+   "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL": 1485
+  }
+ },
+ "annual_series_2000_2024": [
+  {
+   "year": 2000,
+   "ug_injuries": 5426,
+   "ug_hours": 88305822,
+   "rate_per_200k_h": 12.289,
+   "coal_injuries": 4617,
+   "coal_hours": 70481962,
+   "coal_rate": 13.101,
+   "metal_injuries": 809,
+   "metal_hours": 17823860,
+   "metal_rate": 9.078
+  },
+  {
+   "year": 2001,
+   "ug_injuries": 5236,
+   "ug_hours": 92498797,
+   "rate_per_200k_h": 11.321,
+   "coal_injuries": 4527,
+   "coal_hours": 74562468,
+   "coal_rate": 12.143,
+   "metal_injuries": 709,
+   "metal_hours": 17936329,
+   "metal_rate": 7.906
+  },
+  {
+   "year": 2002,
+   "ug_injuries": 4803,
+   "ug_hours": 86180799,
+   "rate_per_200k_h": 11.146,
+   "coal_injuries": 4250,
+   "coal_hours": 70439551,
+   "coal_rate": 12.067,
+   "metal_injuries": 553,
+   "metal_hours": 15741248,
+   "metal_rate": 7.026
+  },
+  {
+   "year": 2003,
+   "ug_injuries": 3774,
+   "ug_hours": 84316632,
+   "rate_per_200k_h": 8.952,
+   "coal_injuries": 3350,
+   "coal_hours": 68778107,
+   "coal_rate": 9.741,
+   "metal_injuries": 424,
+   "metal_hours": 15538525,
+   "metal_rate": 5.457
+  },
+  {
+   "year": 2004,
+   "ug_injuries": 3991,
+   "ug_hours": 89918486,
+   "rate_per_200k_h": 8.877,
+   "coal_injuries": 3491,
+   "coal_hours": 73516015,
+   "coal_rate": 9.497,
+   "metal_injuries": 500,
+   "metal_hours": 16402471,
+   "metal_rate": 6.097
+  },
+  {
+   "year": 2005,
+   "ug_injuries": 4102,
+   "ug_hours": 98315825,
+   "rate_per_200k_h": 8.345,
+   "coal_injuries": 3543,
+   "coal_hours": 80891163,
+   "coal_rate": 8.76,
+   "metal_injuries": 559,
+   "metal_hours": 17424662,
+   "metal_rate": 6.416
+  },
+  {
+   "year": 2006,
+   "ug_injuries": 4032,
+   "ug_hours": 103508928,
+   "rate_per_200k_h": 7.791,
+   "coal_injuries": 3540,
+   "coal_hours": 85219381,
+   "coal_rate": 8.308,
+   "metal_injuries": 492,
+   "metal_hours": 18289547,
+   "metal_rate": 5.38
+  },
+  {
+   "year": 2007,
+   "ug_injuries": 3922,
+   "ug_hours": 104422158,
+   "rate_per_200k_h": 7.512,
+   "coal_injuries": 3353,
+   "coal_hours": 84475287,
+   "coal_rate": 7.938,
+   "metal_injuries": 569,
+   "metal_hours": 19946871,
+   "metal_rate": 5.705
+  },
+  {
+   "year": 2008,
+   "ug_injuries": 3981,
+   "ug_hours": 112922754,
+   "rate_per_200k_h": 7.051,
+   "coal_injuries": 3427,
+   "coal_hours": 91730041,
+   "coal_rate": 7.472,
+   "metal_injuries": 554,
+   "metal_hours": 21192713,
+   "metal_rate": 5.228
+  },
+  {
+   "year": 2009,
+   "ug_injuries": 3457,
+   "ug_hours": 108262482,
+   "rate_per_200k_h": 6.386,
+   "coal_injuries": 3049,
+   "coal_hours": 90344779,
+   "coal_rate": 6.75,
+   "metal_injuries": 408,
+   "metal_hours": 17917703,
+   "metal_rate": 4.554
+  },
+  {
+   "year": 2010,
+   "ug_injuries": 3521,
+   "ug_hours": 114189822,
+   "rate_per_200k_h": 6.167,
+   "coal_injuries": 3047,
+   "coal_hours": 94802851,
+   "coal_rate": 6.428,
+   "metal_injuries": 474,
+   "metal_hours": 19386971,
+   "metal_rate": 4.89
+  },
+  {
+   "year": 2011,
+   "ug_injuries": 3775,
+   "ug_hours": 127276647,
+   "rate_per_200k_h": 5.932,
+   "coal_injuries": 3284,
+   "coal_hours": 105327418,
+   "coal_rate": 6.236,
+   "metal_injuries": 491,
+   "metal_hours": 21949229,
+   "metal_rate": 4.474
+  },
+  {
+   "year": 2012,
+   "ug_injuries": 3507,
+   "ug_hours": 122888857,
+   "rate_per_200k_h": 5.708,
+   "coal_injuries": 2978,
+   "coal_hours": 99882368,
+   "coal_rate": 5.963,
+   "metal_injuries": 529,
+   "metal_hours": 23006489,
+   "metal_rate": 4.599
+  },
+  {
+   "year": 2013,
+   "ug_injuries": 3290,
+   "ug_hours": 115634711,
+   "rate_per_200k_h": 5.69,
+   "coal_injuries": 2834,
+   "coal_hours": 92037003,
+   "coal_rate": 6.158,
+   "metal_injuries": 456,
+   "metal_hours": 23597708,
+   "metal_rate": 3.865
+  },
+  {
+   "year": 2014,
+   "ug_injuries": 3047,
+   "ug_hours": 110396671,
+   "rate_per_200k_h": 5.52,
+   "coal_injuries": 2685,
+   "coal_hours": 87245029,
+   "coal_rate": 6.155,
+   "metal_injuries": 362,
+   "metal_hours": 23151642,
+   "metal_rate": 3.127
+  },
+  {
+   "year": 2015,
+   "ug_injuries": 2506,
+   "ug_hours": 95009955,
+   "rate_per_200k_h": 5.275,
+   "coal_injuries": 2115,
+   "coal_hours": 72357953,
+   "coal_rate": 5.846,
+   "metal_injuries": 391,
+   "metal_hours": 22652002,
+   "metal_rate": 3.452
+  },
+  {
+   "year": 2016,
+   "ug_injuries": 1996,
+   "ug_hours": 73673641,
+   "rate_per_200k_h": 5.418,
+   "coal_injuries": 1680,
+   "coal_hours": 53250484,
+   "coal_rate": 6.31,
+   "metal_injuries": 316,
+   "metal_hours": 20423157,
+   "metal_rate": 3.095
+  },
+  {
+   "year": 2017,
+   "ug_injuries": 2131,
+   "ug_hours": 79474848,
+   "rate_per_200k_h": 5.363,
+   "coal_injuries": 1863,
+   "coal_hours": 59177327,
+   "coal_rate": 6.296,
+   "metal_injuries": 268,
+   "metal_hours": 20297521,
+   "metal_rate": 2.641
+  },
+  {
+   "year": 2018,
+   "ug_injuries": 2013,
+   "ug_hours": 82236984,
+   "rate_per_200k_h": 4.896,
+   "coal_injuries": 1708,
+   "coal_hours": 60992219,
+   "coal_rate": 5.601,
+   "metal_injuries": 305,
+   "metal_hours": 21244765,
+   "metal_rate": 2.871
+  },
+  {
+   "year": 2019,
+   "ug_injuries": 1988,
+   "ug_hours": 82161329,
+   "rate_per_200k_h": 4.839,
+   "coal_injuries": 1689,
+   "coal_hours": 60722523,
+   "coal_rate": 5.563,
+   "metal_injuries": 299,
+   "metal_hours": 21438806,
+   "metal_rate": 2.789
+  },
+  {
+   "year": 2020,
+   "ug_injuries": 1441,
+   "ug_hours": 64276947,
+   "rate_per_200k_h": 4.484,
+   "coal_injuries": 1140,
+   "coal_hours": 43770892,
+   "coal_rate": 5.209,
+   "metal_injuries": 301,
+   "metal_hours": 20506055,
+   "metal_rate": 2.936
+  },
+  {
+   "year": 2021,
+   "ug_injuries": 1532,
+   "ug_hours": 65416304,
+   "rate_per_200k_h": 4.684,
+   "coal_injuries": 1247,
+   "coal_hours": 44175320,
+   "coal_rate": 5.646,
+   "metal_injuries": 285,
+   "metal_hours": 21240984,
+   "metal_rate": 2.683
+  },
+  {
+   "year": 2022,
+   "ug_injuries": 1639,
+   "ug_hours": 71573668,
+   "rate_per_200k_h": 4.58,
+   "coal_injuries": 1356,
+   "coal_hours": 49831121,
+   "coal_rate": 5.442,
+   "metal_injuries": 283,
+   "metal_hours": 21742547,
+   "metal_rate": 2.603
+  },
+  {
+   "year": 2023,
+   "ug_injuries": 1711,
+   "ug_hours": 74708923,
+   "rate_per_200k_h": 4.58,
+   "coal_injuries": 1403,
+   "coal_hours": 52831013,
+   "coal_rate": 5.311,
+   "metal_injuries": 308,
+   "metal_hours": 21877910,
+   "metal_rate": 2.816
+  },
+  {
+   "year": 2024,
+   "ug_injuries": 1630,
+   "ug_hours": 73363095,
+   "rate_per_200k_h": 4.444,
+   "coal_injuries": 1363,
+   "coal_hours": 51984563,
+   "coal_rate": 5.244,
+   "metal_injuries": 267,
+   "metal_hours": 21378532,
+   "metal_rate": 2.498
+  }
+ ],
+ "rate_trends": {
+  "log_linear_rate_2000_2024": {
+   "slope": -0.040404,
+   "annual_change_pct": -3.96,
+   "ci95_pct": [
+    -4.45,
+    -3.467
+   ],
+   "p": 3.793192017235595e-14,
+   "r2": 0.9206,
+   "n_years": 25
+  },
+  "log_linear_injuries_2000_2024": {
+   "slope": -0.053994,
+   "annual_change_pct": -5.256,
+   "ci95_pct": [
+    -5.929,
+    -4.579
+   ],
+   "p": 8.977472643753266e-14,
+   "r2": 0.9145,
+   "n_years": 25
+  },
+  "poisson_offset_hours_2000_2024": {
+   "annual_change_pct": -4.354,
+   "ci95_pct": [
+    -4.457,
+    -4.251
+   ],
+   "p": 0.0
+  },
+  "log_linear_rate_2000_2019": {
+   "slope": -0.047391,
+   "annual_change_pct": -4.629,
+   "ci95_pct": [
+    -5.224,
+    -4.029
+   ],
+   "p": 4.8593799517801054e-12,
+   "r2": 0.9335,
+   "n_years": 20
+  },
+  "log_linear_rate_excl_2020": {
+   "slope": -0.040217,
+   "annual_change_pct": -3.942,
+   "ci95_pct": [
+    -4.457,
+    -3.424
+   ],
+   "p": 2.4601549769764624e-13,
+   "r2": 0.9163,
+   "n_years": 24
+  },
+  "log_linear_rate_2005_2024": {
+   "slope": -0.031325,
+   "annual_change_pct": -3.084,
+   "ci95_pct": [
+    -3.485,
+    -2.681
+   ],
+   "p": 4.974913003150344e-12,
+   "r2": 0.9333,
+   "n_years": 20
+  },
+  "rate_2000_2010_2020_2024": {
+   "2000": 12.289,
+   "2010": 6.167,
+   "2019": 4.839,
+   "2020": 4.484,
+   "2024": 4.444
+  },
+  "injuries_2000_2010_2019_2020_2024": {
+   "2000": 5426,
+   "2010": 3521,
+   "2019": 1988,
+   "2020": 1441,
+   "2024": 1630
+  },
+  "hours_2000_2024": {
+   "2000": 88305822,
+   "2024": 73363095,
+   "change_pct": -16.9
+  },
+  "injury_change_2000_2024_pct": -70.0,
+  "rate_change_2000_2024_pct": -63.8
+ },
+ "share_trends_2005_2024_poisson": {
+  "LAST OPEN CROSSCUT": {
+   "annual_change_pct": -1.525,
+   "ci95_pct": [
+    -1.763,
+    -1.286
+   ],
+   "p": 1.9846467031235039e-35
+  },
+  "FACE": {
+   "annual_change_pct": 0.53,
+   "ci95_pct": [
+    0.281,
+    0.78
+   ],
+   "p": 2.9564397538696806e-05
+  },
+  "INTERSECTION": {
+   "annual_change_pct": 1.053,
+   "ci95_pct": [
+    0.596,
+    1.512
+   ],
+   "p": 5.97688618203735e-06
+  },
+  "VERTICAL SHAFT": {
+   "annual_change_pct": 5.26,
+   "ci95_pct": [
+    4.57,
+    5.956
+   ],
+   "p": 1.3211561195648993e-52
+  },
+  "SLOPE/INCLINED SHAFT": {
+   "annual_change_pct": 1.432,
+   "ci95_pct": [
+    0.61,
+    2.26
+   ],
+   "p": 0.0006103374777842201
+  },
+  "UNDERGROUND SHOP/OFFICE": {
+   "annual_change_pct": 0.292,
+   "ci95_pct": [
+    -0.772,
+    1.367
+   ],
+   "p": 0.5922016519943518
+  }
+ },
+ "sensitivity": {
+  "S1_excl_not_marked": {
+   "n": 55202,
+   "severe_total": 890,
+   "severe_pct": 1.61,
+   "fatal_total": 313,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 41.24,
+    "FACE": 37.28,
+    "INTERSECTION": 11.03,
+    "VERTICAL SHAFT": 4.93,
+    "SLOPE/INCLINED SHAFT": 3.4,
+    "UNDERGROUND SHOP/OFFICE": 2.03,
+    "OTHER": 0.08
+   },
+   "intersection": {
+    "n": 6091,
+    "share_pct": 11.03,
+    "severe": 157,
+    "severe_pct": 2.58
+   },
+   "face": {
+    "n": 20579,
+    "share_pct": 37.28,
+    "severe": 325,
+    "severe_pct": 1.58
+   },
+   "last_open_crosscut": {
+    "n": 22765,
+    "share_pct": 41.24,
+    "severe": 303,
+    "severe_pct": 1.33
+   },
+   "not_marked_n": 0
+  },
+  "S2_excl_missing_method": {
+   "n": 51889,
+   "severe_total": 838,
+   "severe_pct": 1.61,
+   "fatal_total": 290,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 39.61,
+    "FACE": 38.52,
+    "INTERSECTION": 11.38,
+    "VERTICAL SHAFT": 4.99,
+    "SLOPE/INCLINED SHAFT": 3.4,
+    "UNDERGROUND SHOP/OFFICE": 1.98,
+    "OTHER": 0.09,
+    "NOT MARKED": 0.03
+   },
+   "intersection": {
+    "n": 5907,
+    "share_pct": 11.38,
+    "severe": 153,
+    "severe_pct": 2.59
+   },
+   "face": {
+    "n": 19989,
+    "share_pct": 38.52,
+    "severe": 315,
+    "severe_pct": 1.58
+   },
+   "last_open_crosscut": {
+    "n": 20554,
+    "share_pct": 39.61,
+    "severe": 269,
+    "severe_pct": 1.31
+   },
+   "not_marked_n": 14
+  },
+  "S3a_coal_only": {
+   "n": 47304,
+   "severe_total": 744,
+   "severe_pct": 1.57,
+   "fatal_total": 245,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 42.3,
+    "FACE": 38.45,
+    "INTERSECTION": 11.57,
+    "VERTICAL SHAFT": 3.68,
+    "SLOPE/INCLINED SHAFT": 3.0,
+    "UNDERGROUND SHOP/OFFICE": 0.88,
+    "OTHER": 0.08,
+    "NOT MARKED": 0.03
+   },
+   "intersection": {
+    "n": 5474,
+    "share_pct": 11.57,
+    "severe": 145,
+    "severe_pct": 2.65
+   },
+   "face": {
+    "n": 18189,
+    "share_pct": 38.45,
+    "severe": 279,
+    "severe_pct": 1.53
+   },
+   "last_open_crosscut": {
+    "n": 20011,
+    "share_pct": 42.3,
+    "severe": 263,
+    "severe_pct": 1.31
+   },
+   "not_marked_n": 16
+  },
+  "S3b_metal_only": {
+   "n": 7917,
+   "severe_total": 149,
+   "severe_pct": 1.88,
+   "fatal_total": 68,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 34.79,
+    "FACE": 30.19,
+    "VERTICAL SHAFT": 12.37,
+    "UNDERGROUND SHOP/OFFICE": 8.9,
+    "INTERSECTION": 7.79,
+    "SLOPE/INCLINED SHAFT": 5.81,
+    "OTHER": 0.11,
+    "NOT MARKED": 0.04
+   },
+   "intersection": {
+    "n": 617,
+    "share_pct": 7.79,
+    "severe": 12,
+    "severe_pct": 1.94
+   },
+   "face": {
+    "n": 2390,
+    "share_pct": 30.19,
+    "severe": 46,
+    "severe_pct": 1.92
+   },
+   "last_open_crosscut": {
+    "n": 2754,
+    "share_pct": 34.79,
+    "severe": 40,
+    "severe_pct": 1.45
+   },
+   "not_marked_n": 3
+  },
+  "S4_excl_2020": {
+   "n": 53780,
+   "severe_total": 865,
+   "severe_pct": 1.61,
+   "fatal_total": 306,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 41.35,
+    "FACE": 37.31,
+    "INTERSECTION": 10.99,
+    "VERTICAL SHAFT": 4.83,
+    "SLOPE/INCLINED SHAFT": 3.38,
+    "UNDERGROUND SHOP/OFFICE": 2.02,
+    "OTHER": 0.09,
+    "NOT MARKED": 0.04
+   },
+   "intersection": {
+    "n": 5912,
+    "share_pct": 10.99,
+    "severe": 153,
+    "severe_pct": 2.59
+   },
+   "face": {
+    "n": 20066,
+    "share_pct": 37.31,
+    "severe": 313,
+    "severe_pct": 1.56
+   },
+   "last_open_crosscut": {
+    "n": 22236,
+    "share_pct": 41.35,
+    "severe": 295,
+    "severe_pct": 1.33
+   },
+   "not_marked_n": 19
+  },
+  "S5_near_face_combined": {
+   "n": 43344,
+   "share_pct": 78.49,
+   "severe": 628,
+   "severe_pct": 1.45,
+   "severe_ci95_pct": [
+    1.34,
+    1.57
+   ]
+  },
+  "S6_alt_window_2004_2024": {
+   "n": 59212,
+   "severe_total": 942,
+   "severe_pct": 1.59,
+   "fatal_total": 329,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 41.1,
+    "FACE": 37.33,
+    "INTERSECTION": 11.01,
+    "VERTICAL SHAFT": 4.76,
+    "SLOPE/INCLINED SHAFT": 3.27,
+    "UNDERGROUND SHOP/OFFICE": 2.05,
+    "OTHER": 0.36,
+    "NOT MARKED": 0.12
+   },
+   "intersection": {
+    "n": 6518,
+    "share_pct": 11.01,
+    "severe": 167,
+    "severe_pct": 2.56
+   },
+   "face": {
+    "n": 22102,
+    "share_pct": 37.33,
+    "severe": 345,
+    "severe_pct": 1.56
+   },
+   "last_open_crosscut": {
+    "n": 24336,
+    "share_pct": 41.1,
+    "severe": 318,
+    "severe_pct": 1.31
+   },
+   "not_marked_n": 72
+  },
+  "S7_excl_other_not_marked": {
+   "n": 55156,
+   "severe_total": 884,
+   "severe_pct": 1.6,
+   "fatal_total": 313,
+   "location_shares_pct": {
+    "LAST OPEN CROSSCUT": 41.27,
+    "FACE": 37.31,
+    "INTERSECTION": 11.04,
+    "VERTICAL SHAFT": 4.94,
+    "SLOPE/INCLINED SHAFT": 3.41,
+    "UNDERGROUND SHOP/OFFICE": 2.03
+   },
+   "intersection": {
+    "n": 6091,
+    "share_pct": 11.04,
+    "severe": 157,
+    "severe_pct": 2.58
+   },
+   "face": {
+    "n": 20579,
+    "share_pct": 37.31,
+    "severe": 325,
+    "severe_pct": 1.58
+   },
+   "last_open_crosscut": {
+    "n": 22765,
+    "share_pct": 41.27,
+    "severe": 303,
+    "severe_pct": 1.33
+   },
+   "not_marked_n": 0
+  },
+  "S8_broad_severe_01_04": {
+   "n": 55221,
+   "broad_severe": 31321,
+   "broad_severe_pct": 56.72,
+   "by_location": {
+    "LAST OPEN CROSSCUT": {
+     "n": 22765,
+     "broad_severe": 12890,
+     "broad_severe_pct": 56.62
+    },
+    "FACE": {
+     "n": 20579,
+     "broad_severe": 11682,
+     "broad_severe_pct": 56.77
+    },
+    "INTERSECTION": {
+     "n": 6091,
+     "broad_severe": 3734,
+     "broad_severe_pct": 61.3
+    },
+    "VERTICAL SHAFT": {
+     "n": 2722,
+     "broad_severe": 1464,
+     "broad_severe_pct": 53.78
+    },
+    "SLOPE/INCLINED SHAFT": {
+     "n": 1879,
+     "broad_severe": 1045,
+     "broad_severe_pct": 55.61
+    },
+    "UNDERGROUND SHOP/OFFICE": {
+     "n": 1120,
+     "broad_severe": 470,
+     "broad_severe_pct": 41.96
+    },
+    "OTHER": {
+     "n": 46,
+     "broad_severe": 28,
+     "broad_severe_pct": 60.87
+    },
+    "NOT MARKED": {
+     "n": 19,
+     "broad_severe": 8,
+     "broad_severe_pct": 42.11
+    }
+   }
+  }
+ },
+ "yearly_primary_2020_check": {
+  "year": 2020,
+  "n": 1441,
+  "severe": 28,
+  "severe_pct": 1.94,
+  "by_location": {
+   "LAST OPEN CROSSCUT": 529,
+   "FACE": 513,
+   "INTERSECTION": 179,
+   "VERTICAL SHAFT": 124,
+   "SLOPE/INCLINED SHAFT": 60,
+   "UNDERGROUND SHOP/OFFICE": 36,
+   "OTHER": 0,
+   "NOT MARKED": 0
+  }
+ },
+ "severe_by_year_2005_2024": {
+  "2005": {
+   "n": 4102,
+   "severe": 62,
+   "severe_pct": 1.51
+  },
+  "2006": {
+   "n": 4032,
+   "severe": 79,
+   "severe_pct": 1.96
+  },
+  "2007": {
+   "n": 3922,
+   "severe": 69,
+   "severe_pct": 1.76
+  },
+  "2008": {
+   "n": 3981,
+   "severe": 66,
+   "severe_pct": 1.66
+  },
+  "2009": {
+   "n": 3457,
+   "severe": 55,
+   "severe_pct": 1.59
+  },
+  "2010": {
+   "n": 3521,
+   "severe": 78,
+   "severe_pct": 2.22
+  },
+  "2011": {
+   "n": 3775,
+   "severe": 68,
+   "severe_pct": 1.8
+  },
+  "2012": {
+   "n": 3507,
+   "severe": 51,
+   "severe_pct": 1.45
+  },
+  "2013": {
+   "n": 3290,
+   "severe": 46,
+   "severe_pct": 1.4
+  },
+  "2014": {
+   "n": 3047,
+   "severe": 40,
+   "severe_pct": 1.31
+  },
+  "2015": {
+   "n": 2506,
+   "severe": 46,
+   "severe_pct": 1.84
+  },
+  "2016": {
+   "n": 1996,
+   "severe": 16,
+   "severe_pct": 0.8
+  },
+  "2017": {
+   "n": 2131,
+   "severe": 30,
+   "severe_pct": 1.41
+  },
+  "2018": {
+   "n": 2013,
+   "severe": 33,
+   "severe_pct": 1.64
+  },
+  "2019": {
+   "n": 1988,
+   "severe": 32,
+   "severe_pct": 1.61
+  },
+  "2020": {
+   "n": 1441,
+   "severe": 28,
+   "severe_pct": 1.94
+  },
+  "2021": {
+   "n": 1532,
+   "severe": 27,
+   "severe_pct": 1.76
+  },
+  "2022": {
+   "n": 1639,
+   "severe": 20,
+   "severe_pct": 1.22
+  },
+  "2023": {
+   "n": 1711,
+   "severe": 29,
+   "severe_pct": 1.69
+  },
+  "2024": {
+   "n": 1630,
+   "severe": 18,
+   "severe_pct": 1.1
+  }
+ },
+ "experience_profile": {
+  "tot_exper_missing_n": 846,
+  "tot_exper_missing_pct": 1.53,
+  "by_location_3": {
+   "FACE": {
+    "1-4": 6039,
+    ">=10": 7836,
+    "<1": 1858,
+    "5-9": 4585,
+    "missing": 261
+   },
+   "INTERSECTION": {
+    ">=10": 2657,
+    "5-9": 1163,
+    "1-4": 1592,
+    "<1": 614,
+    "missing": 65
+   },
+   "LAST OPEN CROSSCUT": {
+    "<1": 2635,
+    "1-4": 5458,
+    "5-9": 3867,
+    ">=10": 10347,
+    "missing": 458
+   }
+  }
+ }
+}

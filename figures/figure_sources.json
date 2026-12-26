@@ -1,0 +1,234 @@
+{
+  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-MSHA地下位置方法\\results_stage2.json",
+  "inputs": {
+    "results_stage2.json": "a0656033d78fa38579133459e0c16e0fdff808815fcad944d42a3c3bd282d4a8",
+    "location_year_panel_2005_2024.csv": "cf7ee5666a982ec961e8b72f3477976841d7149e798ad92316c0348f3b6fea27",
+    "location_primary_table.csv": "ccb67b8788599e50fc00582f05e5c32e888867bb2c4b0211d6b6a179dd99a667",
+    "msah_ug_injuries_2000_2024.csv": "ea950be0f89a3b123c350b71b65598b85c0ec61a37aacd79fd33275b48c07843"
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "name": "Figure1.png",
+        "bytes": 330584,
+        "sha256": "811f38fb8269015de4dcc3f66dfa63564e5bf1388348f9648dd47dfd5e971156",
+        "size_px": [
+          4063,
+          2669
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure1.tif",
+        "bytes": 890410,
+        "sha256": "72a2b028d8591bfe01978e78584d97f1091b1d4a44e16c1df7006a0590a3377f",
+        "size_px": [
+          4063,
+          2669
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure1_source.csv",
+        "bytes": 8002,
+        "sha256": "631f602232606dc3724da89e7e05a24e0c2defb6353300d638cc9d865dd34d47"
+      }
+    },
+    "Figure2": {
+      "png": {
+        "name": "Figure2.png",
+        "bytes": 380404,
+        "sha256": "73061b9c257067b7f529e29c3d0954c29f05ac268101ffb1b351d01fc7aa3a35",
+        "size_px": [
+          4230,
+          2334
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure2.tif",
+        "bytes": 1182716,
+        "sha256": "3b4aa89645a4d94194f907bb7664263cf777e420d96075cfa6bc039b0ca21250",
+        "size_px": [
+          4230,
+          2334
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure2_source.csv",
+        "bytes": 1937,
+        "sha256": "77d38c7cfc46986e22ec89f2cdfae94a7901db04429a143a16c88aac127ac10b"
+      }
+    },
+    "Figure3": {
+      "png": {
+        "name": "Figure3.png",
+        "bytes": 295661,
+        "sha256": "9a4a4006ad149468b0006503dd41b1153d6d8ff1284747194f3137c7b5f7e415",
+        "size_px": [
+          4113,
+          1640
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure3.tif",
+        "bytes": 554706,
+        "sha256": "4ccdc068c8b661b5ed9fea025571ae2eacb430ad27ffa3e1f0e23937ac0e18f4",
+        "size_px": [
+          4113,
+          1640
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure3_source.csv",
+        "bytes": 1430,
+        "sha256": "b727a8ce291891fe50368a47cab6f7fbbcd1b7317f69da46756ca717eb1a7ded"
+      }
+    }
+  },
+  "key_values": {
+    "primary_underground_2005_2024": 55221,
+    "primary_severe_01_02": 893,
+    "primary_fatal_01": 313,
+    "location_share_pct": {
+      "LAST OPEN CROSSCUT": 41.23,
+      "FACE": 37.27,
+      "INTERSECTION": 11.03,
+      "near_face_combined": 78.49
+    },
+    "severe_pct": {
+      "INTERSECTION": 2.58,
+      "FACE": 1.58,
+      "ratio_intersection_vs_face": 1.632
+    },
+    "fatal_pct": {
+      "INTERSECTION": 1.17,
+      "FACE": 0.47,
+      "LAST OPEN CROSSCUT": 0.49
+    },
+    "fatal_classification_counts": {
+      "FACE": {
+        "FALL OF ROOF OR BACK": 32,
+        "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL": 26,
+        "MACHINERY": 19,
+        "POWERED HAULAGE": 11,
+        "IGNITION OR EXPLOSION OF GAS OR DUST": 2,
+        "OTHER_GROUP": 7
+      },
+      "LAST OPEN CROSSCUT": {
+        "FALL OF ROOF OR BACK": 10,
+        "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL": 11,
+        "MACHINERY": 15,
+        "POWERED HAULAGE": 40,
+        "IGNITION OR EXPLOSION OF GAS OR DUST": 17,
+        "OTHER_GROUP": 18
+      },
+      "INTERSECTION": {
+        "FALL OF ROOF OR BACK": 13,
+        "FALL OF FACE/RIB/PILLAR/SIDE/HIGHWALL": 4,
+        "MACHINERY": 3,
+        "POWERED HAULAGE": 24,
+        "IGNITION OR EXPLOSION OF GAS OR DUST": 26,
+        "OTHER_GROUP": 1
+      }
+    },
+    "fatal_classification_total": {
+      "FACE": 97,
+      "LAST OPEN CROSSCUT": 111,
+      "INTERSECTION": 71
+    },
+    "rate_2000": 12.289,
+    "rate_2020": 4.484,
+    "rate_2024": 4.444,
+    "rate_change_2000_2024_pct": -63.8,
+    "rate_loglinear_annual_change_pct": -3.96,
+    "share_trends": {
+      "LAST OPEN CROSSCUT": {
+        "annual_change_pct": -1.525,
+        "ci95_pct": [
+          -1.763,
+          -1.286
+        ],
+        "p": 1.9846467031235039e-35
+      },
+      "FACE": {
+        "annual_change_pct": 0.53,
+        "ci95_pct": [
+          0.281,
+          0.78
+        ],
+        "p": 2.9564397538696806e-05
+      },
+      "INTERSECTION": {
+        "annual_change_pct": 1.053,
+        "ci95_pct": [
+          0.596,
+          1.512
+        ],
+        "p": 5.97688618203735e-06
+      },
+      "VERTICAL SHAFT": {
+        "annual_change_pct": 5.26,
+        "ci95_pct": [
+          4.57,
+          5.956
+        ],
+        "p": 1.3211561195648993e-52
+      },
+      "SLOPE/INCLINED SHAFT": {
+        "annual_change_pct": 1.432,
+        "ci95_pct": [
+          0.61,
+          2.26
+        ],
+        "p": 0.0006103374777842201
+      },
+      "UNDERGROUND SHOP/OFFICE": {
+        "annual_change_pct": 0.292,
+        "ci95_pct": [
+          -0.772,
+          1.367
+        ],
+        "p": 0.5922016519943518
+      }
+    },
+    "counts_2005_2024": {
+      "LAST OPEN CROSSCUT": [
+        1851,
+        503
+      ],
+      "FACE": [
+        1551,
+        663
+      ],
+      "INTERSECTION": [
+        428,
+        262
+      ]
+    }
+  }
+}
