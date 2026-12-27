@@ -1,0 +1,494 @@
+{
+ "label": "Manuscript_zh_v7_矿业安全与环保.md",
+ "total": 73,
+ "pass": 73,
+ "fail": 0,
+ "groups": {
+  "A": {
+   "total": 14,
+   "pass": 14,
+   "fail": 0
+  },
+  "B": {
+   "total": 13,
+   "pass": 13,
+   "fail": 0
+  },
+  "C": {
+   "total": 5,
+   "pass": 5,
+   "fail": 0
+  },
+  "D": {
+   "total": 2,
+   "pass": 2,
+   "fail": 0
+  },
+  "E": {
+   "total": 9,
+   "pass": 9,
+   "fail": 0
+  },
+  "F": {
+   "total": 1,
+   "pass": 1,
+   "fail": 0
+  },
+  "G": {
+   "total": 6,
+   "pass": 6,
+   "fail": 0
+  },
+  "H": {
+   "total": 16,
+   "pass": 16,
+   "fail": 0
+  },
+  "I": {
+   "total": 7,
+   "pass": 7,
+   "fail": 0
+  }
+ },
+ "failures": [],
+ "checks": [
+  {
+   "group": "A",
+   "name": "A1 v7 文件 34,780 字节、266 行、SHA-256 3687efb2…ad80682",
+   "status": "PASS",
+   "detail": "34780 266 3687efb207ff321970299c04c92b93d49e02d6293f4a847e7aeea8609ad80682"
+  },
+  {
+   "group": "A",
+   "name": "A2 v6 文件未改（34,669 字节、266 行、SHA-256 dcecdb3d…4329f4）",
+   "status": "PASS",
+   "detail": "34669 dcecdb3d6f2125b136b5e505bd9577a04680648a4809707078f8be5b1c4329f4"
+  },
+  {
+   "group": "A",
+   "name": "A2b v5 文件未改（45,765 字节、298 行、SHA-256 b32d3574…619fd1）",
+   "status": "PASS",
+   "detail": "45765 b32d35743aed8fd71b655d745c1e466c9c0be238fe5086364dab4a1ffc619fd1"
+  },
+  {
+   "group": "A",
+   "name": "A3 样本流与原始 CSV 一致：265442/232721/78451/55221/893/313/47304/7917",
+   "status": "PASS",
+   "detail": "all=78451 prim=55221 sev=893 fat=313 coal=47304 metal=7917"
+  },
+  {
+   "group": "A",
+   "name": "A4 v7 文本含样本流与比例：265442/232721/78451/33.71%/55221/893/1.62%/313/0.57%/47304/85.66%/7917/14.34%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "A",
+   "name": "A5 全期严重 1218（1.55%）与死亡 430（0.55%）",
+   "status": "PASS",
+   "detail": "1218 430"
+  },
+  {
+   "group": "A",
+   "name": "A6 井下工时 2320935085；2000 88305822；2024 73363095（−16.9%）",
+   "status": "PASS",
+   "detail": "2320935085 88305822 73363095"
+  },
+  {
+   "group": "A",
+   "name": "A7 location_year_panel 160 行＝20 年×8 类，逐年闭合",
+   "status": "PASS",
+   "detail": "rows=160"
+  },
+  {
+   "group": "A",
+   "name": "A8 位置编码断点 0/1/2/317/1571/1851；OTHER 1727→3；NOT MARKED 942→4；2005 后合计 65",
+   "status": "PASS",
+   "detail": "[0, 1, 2, 317, 1571, 1851]"
+  },
+  {
+   "group": "A",
+   "name": "A9 采矿方法缺失 3332（6.03%），66.4% 在最后开放横川、17.7% 在工作面",
+   "status": "PASS",
+   "detail": "3332 6.03"
+  },
+  {
+   "group": "A",
+   "name": "A10 8 类位置、8 类方法、27 类事故类别（df=182 与 49）",
+   "status": "PASS",
+   "detail": "8/8/27"
+  },
+  {
+   "group": "A",
+   "name": "A11 阶段 2 独立核验 262 项 PASS 262、FAIL 0",
+   "status": "PASS",
+   "detail": "262/262"
+  },
+  {
+   "group": "A",
+   "name": "A12 results_stage2.json SHA-256 与 figure_sources.json 一致（a0656033…d4a8）",
+   "status": "PASS",
+   "detail": "a0656033d78fa38579133459e0c16e0fdff808815fcad944d42a3c3bd282d4a8"
+  },
+  {
+   "group": "A",
+   "name": "A13 2020 年 1441 例、严重 28 例（1.94%）",
+   "status": "PASS",
+   "detail": "1.94"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 LAST OPEN CROSSCUT",
+   "status": "PASS",
+   "detail": "| LAST OPEN CROSSCUT | 22 765 | 41.23（40.82—41.64） | 303 | 1.33（1.19—1.49） | 111 | 0.49（0.41—0.59） | 87.90 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 FACE",
+   "status": "PASS",
+   "detail": "| FACE | 20 579 | 37.27（36.86—37.67） | 325 | 1.58（1.42—1.76） | 97 | 0.47（0.39—0.57） | 88.39 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 INTERSECTION",
+   "status": "PASS",
+   "detail": "| INTERSECTION | 6 091 | 11.03（10.77—11.29） | 157 | 2.58（2.21—3.01） | 71 | 1.17（0.93—1.47） | 89.87 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 VERTICAL SHAFT",
+   "status": "PASS",
+   "detail": "| VERTICAL SHAFT | 2 722 | 4.93（4.75—5.11） | 49 | 1.80（1.36—2.37） | 20 | 0.73（0.48—1.13） | 64.03 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 SLOPE/INCLINED SHAFT",
+   "status": "PASS",
+   "detail": "| SLOPE/INCLINED SHAFT | 1 879 | 3.40（3.25—3.56） | 32 | 1.70（1.21—2.39） | 11 | 0.59（0.33—1.05） | 75.52 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 UNDERGROUND SHOP/OFFICE",
+   "status": "PASS",
+   "detail": "| UNDERGROUND SHOP/OFFICE | 1 120 | 2.03（1.91—2.15） | 18 | 1.61（1.02—2.53） | 3 | 0.27（0.09—0.78） | 37.05 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 OTHER",
+   "status": "PASS",
+   "detail": "| OTHER | 46 | 0.08（0.06—0.11） | 6 | 13.04（6.12—25.67） | 0 | 0.00（0.00—7.71） | 80.43 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1行 NOT MARKED",
+   "status": "PASS",
+   "detail": "| NOT MARKED | 19 | 0.03（0.02—0.05） | 3 | 15.79（5.52—37.57） | 0 | 0.00（0.00—16.82） | 84.21 |"
+  },
+  {
+   "group": "B",
+   "name": "B 表1合计行",
+   "status": "PASS",
+   "detail": "| 合计 | 55 221 | 100.00 | 893 | 1.62（1.52—1.73） | 313 | 0.57（0.51—0.63） | 85.66 |"
+  },
+  {
+   "group": "B",
+   "name": "B 三者合计 49435 例（89.52%）",
+   "status": "PASS",
+   "detail": "49435"
+  },
+  {
+   "group": "B",
+   "name": "B 近工作面合并 43344 例（78.49%），严重 628（1.45%，CI 1.34—1.57）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "B",
+   "name": "B 2005→2024 伤害 4102→1630（−60.3%）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "B",
+   "name": "B 交叉点 157 例 2.58%，死亡 71 例 1.17%；工作面 325 例 1.58%，死亡 97 例 0.47%；横川 303 例 1.33%，死亡 111 例 0.49%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "C",
+   "name": "C1 表2 Panel A 六行逐格（RR与Katz 95% CI、2×2卡方p、Fisher校正p、Bonferroni p）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "C",
+   "name": "C2 表2 Panel B 六行逐格（煤矿与金属非金属分层）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "C",
+   "name": "C3 全局检验与交互：8×2 109.613（df7，p=1.10e-20，V=.0446）、6×2 48.228（df5，p=3.19e-09，V=.0296）、位置×矿种 3655.177（V=.2573）、交互 7.95（df5，p=.1590，n=55156）",
+   "status": "PASS",
+   "detail": "109.613 48.228 3655.177 7.95"
+  },
+  {
+   "group": "C",
+   "name": "C4 Fisher 校正 3.75e-06、2×2 卡方 2.78e-07、Bonferroni 1.39e-06；横川 0.0308/0.1643/0.1538",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "C",
+   "name": "C5 表2注 Panel B 仅含六类主要位置：煤矿六类和 47,251 + 53 = 47,304；金属非金属六类和 7,905 + 12 = 7,917",
+   "status": "PASS",
+   "detail": "47251 7905"
+  },
+  {
+   "group": "D",
+   "name": "D1 表3 Panel A 六行逐格（率、变化、对数线性、Poisson、敏感性）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "D",
+   "name": "D2 表3 Panel B 六行逐格（位置份额 Poisson 年变化、95% CI、p）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E1 2.4 顶板片帮：7247（严重164、死亡100）；位置 4566/63.01%、1607/22.17%、613/8.46%；方法 5186/71.56%、770/10.63%；670→187；−8.323%（−9.609至−7.018，R²=.9026）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E2 2.3 方法构成：连续采煤机 34956/63.30%/1.53%/168；长壁 8243/14.93%/1.69%/49；传统 4467/8.09%/1.90%/37；Caving 240/3.75%/7",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E3 2.3 关联：位置×类别 7655.955（df182，V=.1407）；位置×方法 7282.360（df49，V=.1373）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E4 2.3 死亡类别构成：交叉点 爆炸26/36.62%、运输24/33.80%、顶板13/18.31%；工作面 顶板32/32.99%、片帮26/26.80%；横川 运输40/36.04%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E5 2.3 前五事故类别：工作面 物料搬运5369、机械3904；横川 物料搬运7396、滑倒3693；交叉点 物料搬运2003、运输946",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E6 2.5 趋势：率 12.289→4.444（−63.8%），伤害 5426→1630（−70.0%），工时 −16.9%，对数线性 −3.96%（−4.45至−3.47，R²=.9206，p=3.79e-14），Poisson −4.354%（−4.457至−4.251）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E7 2.5 份额：横川 −1.525%、交叉点 +1.053%、工作面 +0.530%、竖井 +5.260%、斜井 +1.432%、车间与办公室不显著",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E8 2.6 敏感性：5 个情景（S1/S2/S4/S6/S7）交叉点 2.56%–2.59%、工作面 1.56%–1.58%；煤矿单层 2.65/1.53；金属非金属 1.94/1.92；S6 11.01/2.56、37.33/1.56；S8 31321 例 56.72%（61.30/56.77/56.62）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "E",
+   "name": "E9 5 个非分层情景（S1/S2/S4/S6/S7）复算区间确为交叉点 2.56–2.59、工作面 1.56–1.58",
+   "status": "PASS",
+   "detail": "inter=2.56-2.59 face=1.56-1.58"
+  },
+  {
+   "group": "F",
+   "name": "F1 表4（S1–S8 九行）逐格与阶段 2 sensitivity 一致",
+   "status": "PASS",
+   "detail": "missing:"
+  },
+  {
+   "group": "G",
+   "name": "G1 中文摘要含全部关键数字并与结果一致（21 个 token）",
+   "status": "PASS",
+   "detail": "missing:"
+  },
+  {
+   "group": "G",
+   "name": "G2 英文摘要数字与中文一致（55,221 / 41.23% / 37.27% / 78.49% / 11.03% / 2.58% / 1.58% / 1.632 / 1.39e-06 / 1.17% / 0.1590 / 12.289 / 4.444 / 3.96% / 1.053% / 1.525%）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "G",
+   "name": "G5 D-P1-1 中文摘要「该差异在数值上主要见于煤矿」与英文摘要 numerically、结论「在数值上主要见于煤矿层」一致，不再出现无限定「该差异主要见于煤矿」",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "G",
+   "name": "G6 K-P2-2 英文摘要年变化写明 relative（1.053% 与 1.525%）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "G",
+   "name": "G3 结论四条含关键数：55221、41.23%、37.27%、78.49%、11.03%、2.58%、1.58%、1.632、1.352至1.970、1.39e-06、1.17%、0.1590、12.289、4.444、−3.96%、1.053%、1.525%",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "G",
+   "name": "G4 3.1 主要发现四点数值与 3.3 竞争性解释数值一致（交叉点死亡26/24/13，连续采煤机63.30%，V=.1373，煤矿85.66%，方法缺失6.03%，S2 2.59%）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H1 题名 19 个汉字（≤20）",
+   "status": "PASS",
+   "detail": "美国地下矿山井下伤害位置构成与严重占比"
+  },
+  {
+   "group": "H",
+   "name": "H2 中文摘要 442 汉字、723 非空白字符（≥350），含目的/方法/结果/结论四要素",
+   "status": "PASS",
+   "detail": "442 723"
+  },
+  {
+   "group": "H",
+   "name": "H3 word-like 7,995（6,000–8,000 区间）",
+   "status": "PASS",
+   "detail": "7995"
+  },
+  {
+   "group": "H",
+   "name": "H4 关键词 6 个且首词为安全工程",
+   "status": "PASS",
+   "detail": "安全工程,地下矿山,井下伤害,发生位置,严重占比,采矿方法"
+  },
+  {
+   "group": "H",
+   "name": "H5 作者署名：王呈瑄第一作者、杨卫华第二作者兼通信，通信邮箱 16263597@cumt.edu.cn",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H6 第一作者简介 100 字以内",
+   "status": "PASS",
+   "detail": "84 chars"
+  },
+  {
+   "group": "H",
+   "name": "H7 参考文献 20 条、序号 1—20、正文首现顺序 1—20 且全部被引",
+   "status": "PASS",
+   "detail": "20 cites=20"
+  },
+  {
+   "group": "H",
+   "name": "H8 参考文献 19 条带 DOI（[1] 为 MSHA 数据源无 DOI；3 条中文自引中英双语各含 DOI）",
+   "status": "PASS",
+   "detail": "20 19 doi_occ=22"
+  },
+  {
+   "group": "H",
+   "name": "H9 本刊自引 3 条（[2] 张培森 2022、[3] 赵丽娟 2024、[4] 曹偈 2024）均为《矿业安全与环保》双语著录且正文实质引用",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H10 无分号、无破折号、无中文引号、无省略号",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H11 六项声明齐备（伦理、数据与代码可用性含仓库、利益冲突、基金、作者贡献、AI 使用）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H12 4 张表 3 条图注；正文引用补充材料表 S1；图 1—3 均有注",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H13 中图分类号 TD77、文献标志码 A、ORCID 0009-0002-9609-2968",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H14 D-P2-2 表1注补八类位置代码中英文映射（8 对）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H15 D-P2-1 2.3 节补方法构成分母口径（全部 55 221 例，含缺失 3 332 例/6.03%）与 Caving 小计数提示（240 例）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "H",
+   "name": "H16 K-P1-1 死亡占比口径统一为六类主要位置最高（2.1 与 3.1），不再出现「八类位置中最高」或「八类最高」",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "I",
+   "name": "I1 v7 正文数字 token 392 个；相对 v6 新增仅 53（表2注 Panel B 煤矿差额 47,304−47,251），无删除",
+   "status": "PASS",
+   "detail": "['53'] removed=[]"
+  },
+  {
+   "group": "I",
+   "name": "I2 新增数值 53 有据：表2 Panel B 六类主要位置煤矿合计 47,251 与全部煤矿 47,304 之差；与金属非金属差额 12 合计 65 等于 OTHER 46 加 NOT MARKED 19",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "I",
+   "name": "I2b v6 相对 v5 的新增数值记录保留：限于 6 项（10334/15032/2018/4000/58 及表3 换行伪 token 32000）",
+   "status": "PASS",
+   "detail": "['10334', '15032', '2018', '32000', '4000', '58']"
+  },
+  {
+   "group": "I",
+   "name": "I2c 相对 v5 新出现数值均有据：10334 与 15032 为新引文献样本量；2018 为赵丽娟 2024 研究期；4000 为表 2 方法类别阈值概括；58% 为 Uakhitova 文献；32000 为表3+2000 换行拼接伪 token",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "I",
+   "name": "I3 v7 参考文献 20 条中保留 v5 的 14 条原文献，并新增 3 条英文严重度文献（Erol 2025、Baraza 2023、Uakhitova 2026）与 3 条《矿业安全与环保》本刊自引",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "I",
+   "name": "I4 v7 保留 v5 的 14 条原文献（按题名关键词抽查 6 条）",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "I",
+   "name": "I5 图件源数据与 results_stage2.json 绑定未改（figure_sources.json inputs 登记哈希与现文件一致）",
+   "status": "PASS",
+   "detail": ""
+  }
+ ]
+}

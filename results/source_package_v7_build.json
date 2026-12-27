@@ -1,0 +1,185 @@
+{
+  "source_manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\Manuscript_zh_v7_矿业安全与环保.md",
+  "source_manuscript_sha256": "3687efb207ff321970299c04c92b93d49e02d6293f4a847e7aeea8609ad80682",
+  "stage_dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round016_msha_loc\\alt_journal_kyhb\\source_package_v7\\王呈瑄_图表源文件",
+  "zip_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\王呈瑄_图表源文件.zip",
+  "zip_bytes": 1083071,
+  "zip_sha256": "0d2972c496ce3160c53ccfe2ea1b874e76c8a8080c5afb1a1df3f646356a1623",
+  "zip_members": [
+    "README_图表源文件清单.txt",
+    "图1/Figure1.png",
+    "图1/Figure1.tif",
+    "图1/Figure1_source.csv",
+    "图1/图1_图注.txt",
+    "图2/Figure2.png",
+    "图2/Figure2.tif",
+    "图2/Figure2_source.csv",
+    "图2/图2_图注.txt",
+    "图3/Figure3.png",
+    "图3/Figure3.tif",
+    "图3/Figure3_source.csv",
+    "图3/图3_图注.txt",
+    "表/表1_井下伤害位置构成与严重度.csv",
+    "表/表1至表4_源数据.xlsx",
+    "表/表2_PanelA_与工作面比较.csv",
+    "表/表2_PanelB_全局检验与矿种分层.csv",
+    "表/表3_PanelA_每20万工时伤害率趋势.csv",
+    "表/表3_PanelB_位置份额Poisson趋势.csv",
+    "表/表4_敏感性分析S1至S8.csv"
+  ],
+  "figures": [
+    {
+      "figure": 1,
+      "dir": "图1",
+      "png": "Figure1.png",
+      "tif": "Figure1.tif",
+      "png_sha256": "c3e529a304636ec7bcdb63bb6b200cc871fc53bddbd4f89fdaa4cea46a3a5ea6",
+      "tif_sha256": "43500f43ea9e5f4baf2e83297333f28085a25efdaac7da05316286934908565e",
+      "size_px": [
+        4063,
+        2669
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "mode": "L",
+      "source_csv": "Figure1_source.csv",
+      "source_csv_rows": 160,
+      "caption": "Figure 1 2005—2024年美国地下矿山井下伤害位置构成与年度例数。Panel a shows annual composition by MSHA location category, 2005–2024. Panel b shows annual counts of the working face (FACE), last open crosscut (LAST OPEN CROSSCUT) and intersections (INTERSECTION).",
+      "caption_sha256": "64e80bc0ff5b18220ae1bfbc1f90d1af7c106393cba0adfc3a7331e7a355f8c6"
+    },
+    {
+      "figure": 2,
+      "dir": "图2",
+      "png": "Figure2.png",
+      "tif": "Figure2.tif",
+      "png_sha256": "6de7b381b8c1250875a3a7aad27ee891d12c110c9af46b5dbe95629da813a08b",
+      "tif_sha256": "09c193d8f35d907924906e0ff09a4f8d2be9e098ba1217331b9b9865aba3b56a",
+      "size_px": [
+        4230,
+        2334
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "mode": "L",
+      "source_csv": "Figure2_source.csv",
+      "source_csv_rows": 26,
+      "caption": "Figure 2 三类主要位置的严重占比与死亡事故类别构成。Panel a shows within-location severe injury shares with Wilson 95% confidence intervals for the eight locations. Panel b shows fatal injury classification at the working face (FACE), last open crosscut (LAST OPEN CROSSCUT) and intersections (INTERSECTION).",
+      "caption_sha256": "8083ac4931cea87fd3d2de249c912998fcf4ae8c57dff74999ae59c5c6327bb5"
+    },
+    {
+      "figure": 3,
+      "dir": "图3",
+      "png": "Figure3.png",
+      "tif": "Figure3.tif",
+      "png_sha256": "d7ea2066224762b956a4279bdc1e0bb3f96ee1a15195bab1a51aea3307923a6e",
+      "tif_sha256": "c1925c742cd512854dbae96c88b93b949df7395c879f1ba8611f04f1393fb7d6",
+      "size_px": [
+        4113,
+        1640
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "mode": "L",
+      "source_csv": "Figure3_source.csv",
+      "source_csv_rows": 31,
+      "caption": "Figure 3 2000—2024年每20万工时井下伤害率与2005—2024年位置份额年变化。Panel a shows injuries per 200 000 underground work-hours, 2000–2024, with the 2020 value marked. Panel b shows Poisson annual change in location share, 2005–2024, with 95% confidence intervals.",
+      "caption_sha256": "cf9bebfe4ba31a9987ac6ecd7f6469cd078dc2afb5a817ec91c17e10faab9d48"
+    }
+  ],
+  "tables": [
+    {
+      "table": 1,
+      "panel": "",
+      "label": "",
+      "file_stem": "表1_井下伤害位置构成与严重度",
+      "csv": "表/表1_井下伤害位置构成与严重度.csv",
+      "sheet": "表1",
+      "rows": 10,
+      "cols": 8,
+      "cells": 80,
+      "cap_cn": "表1 2005—2024年美国地下矿山井下伤害的位置构成与严重度",
+      "cap_en": "Table 1 Composition and severity of underground injuries by location in United States underground mines, 2005—2024",
+      "note": "注：严重伤害为DEGREE_INJURY_CD 01与02。构成、严重占比与死亡占比的95% CI为Wilson区间。煤矿占比为该位置煤矿井下伤害占该位置全部井下伤害的百分比。位置代码对应：LAST OPEN CROSSCUT最后开放横川，FACE工作面，INTERSECTION交叉点，VERTICAL SHAFT竖井，SLOPE/INCLINED SHAFT斜井，UNDERGROUND SHOP/OFFICE地下车间与办公室，OTHER其他，NOT MARKED未标记。"
+    },
+    {
+      "table": 2,
+      "panel": "A",
+      "label": "Panel A 与工作面比较（主5类位置，5次Bonferroni校正）",
+      "file_stem": "表2_PanelA_与工作面比较",
+      "csv": "表/表2_PanelA_与工作面比较.csv",
+      "sheet": "表2_PanelA",
+      "rows": 7,
+      "cols": 7,
+      "cells": 49,
+      "cap_cn": "表2 位置严重占比的两两比较、全局检验与矿种分层",
+      "cap_en": "Table 2 Pairwise comparisons, global tests and mine-type stratification of severe injury share by location",
+      "note": "注：Panel A的严重占比比95% CI按Katz对数区间计算，未作多重比较校正。Panel B仅含六类主要位置，不含OTHER与NOT MARKED（煤矿53例，金属非金属12例）。"
+    },
+    {
+      "table": 2,
+      "panel": "B",
+      "label": "Panel B 全局检验与煤矿、金属非金属分层",
+      "file_stem": "表2_PanelB_全局检验与矿种分层",
+      "csv": "表/表2_PanelB_全局检验与矿种分层.csv",
+      "sheet": "表2_PanelB",
+      "rows": 7,
+      "cols": 5,
+      "cells": 35,
+      "cap_cn": "表2 位置严重占比的两两比较、全局检验与矿种分层",
+      "cap_en": "Table 2 Pairwise comparisons, global tests and mine-type stratification of severe injury share by location",
+      "note": "注：Panel A的严重占比比95% CI按Katz对数区间计算，未作多重比较校正。Panel B仅含六类主要位置，不含OTHER与NOT MARKED（煤矿53例，金属非金属12例）。"
+    },
+    {
+      "table": 3,
+      "panel": "A",
+      "label": "Panel A 每20万工时井下伤害率",
+      "file_stem": "表3_PanelA_每20万工时伤害率趋势",
+      "csv": "表/表3_PanelA_每20万工时伤害率趋势.csv",
+      "sheet": "表3_PanelA",
+      "rows": 7,
+      "cols": 2,
+      "cells": 14,
+      "cap_cn": "表3 2000—2024年每20万工时井下伤害率趋势与2005—2024年位置份额趋势",
+      "cap_en": "Table 3 Trends in injuries per 200 000 underground work-hours (2000—2024) and in location shares (2005—2024)",
+      "note": "注：伤害率为年度井下伤害数除以年度井下工时乘200 000。"
+    },
+    {
+      "table": 3,
+      "panel": "B",
+      "label": "Panel B 2005—2024年位置份额Poisson趋势（以当年井下伤害总数为偏移）",
+      "file_stem": "表3_PanelB_位置份额Poisson趋势",
+      "csv": "表/表3_PanelB_位置份额Poisson趋势.csv",
+      "sheet": "表3_PanelB",
+      "rows": 7,
+      "cols": 4,
+      "cells": 28,
+      "cap_cn": "表3 2000—2024年每20万工时井下伤害率趋势与2005—2024年位置份额趋势",
+      "cap_en": "Table 3 Trends in injuries per 200 000 underground work-hours (2000—2024) and in location shares (2005—2024)",
+      "note": "注：伤害率为年度井下伤害数除以年度井下工时乘200 000。"
+    },
+    {
+      "table": 4,
+      "panel": "",
+      "label": "",
+      "file_stem": "表4_敏感性分析S1至S8",
+      "csv": "表/表4_敏感性分析S1至S8.csv",
+      "sheet": "表4",
+      "rows": 10,
+      "cols": 6,
+      "cells": 60,
+      "cap_cn": "表4 敏感性分析S1至S8",
+      "cap_en": "Table 4 Sensitivity analyses S1 to S8",
+      "note": "注：S5为工作面与最后开放横川合并口径。S8为宽口径严重伤害占全部井下伤害的百分比。其余情景严重占比为01与02口径。"
+    }
+  ],
+  "total_table_blocks": 6,
+  "total_table_cells": 266,
+  "readme_sha256": "b24bea9ba26f39b97d07e05fc8c644d12251780b8ac05994a5049050c01dce09",
+  "xlsx_sha256": "b67a21add00285ecfa89e0343355e4ea248d31eb63f5d7c9b562a4897bef4dd4"
+}

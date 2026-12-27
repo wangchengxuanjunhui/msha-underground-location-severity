@@ -1,0 +1,369 @@
+{
+  "manuscript_sha256": "3687efb207ff321970299c04c92b93d49e02d6293f4a847e7aeea8609ad80682",
+  "zip_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\王呈瑄_图表源文件.zip",
+  "zip_bytes": 1083071,
+  "zip_sha256": "0d2972c496ce3160c53ccfe2ea1b874e76c8a8080c5afb1a1df3f646356a1623",
+  "zip_members": 20,
+  "xlsx_sha256": "b67a21add00285ecfa89e0343355e4ea248d31eb63f5d7c9b562a4897bef4dd4",
+  "readme_sha256": "b24bea9ba26f39b97d07e05fc8c644d12251780b8ac05994a5049050c01dce09",
+  "total_checks": 71,
+  "passed": 71,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "source_manuscript_sha_unchanged",
+      "ok": true,
+      "detail": "3687efb207ff321970299c04c92b93d49e02d6293f4a847e7aeea8609ad80682"
+    },
+    {
+      "name": "expected_table_blocks_6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "expected_rows_cols",
+      "ok": true,
+      "detail": "[(10, 8), (7, 7), (7, 5), (7, 2), (7, 4), (10, 6)]"
+    },
+    {
+      "name": "xlsx_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "xlsx_sheet_names",
+      "ok": true,
+      "detail": "['说明', '表1', '表2_PanelA', '表2_PanelB', '表3_PanelA', '表3_PanelB', '表4']"
+    },
+    {
+      "name": "xlsx_表1_rows_cols",
+      "ok": true,
+      "detail": "(10, 8)"
+    },
+    {
+      "name": "xlsx_表1_all_cells_exact",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "xlsx_表2_PanelA_rows_cols",
+      "ok": true,
+      "detail": "(7, 7)"
+    },
+    {
+      "name": "xlsx_表2_PanelA_all_cells_exact",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "xlsx_表2_PanelB_rows_cols",
+      "ok": true,
+      "detail": "(7, 5)"
+    },
+    {
+      "name": "xlsx_表2_PanelB_all_cells_exact",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "xlsx_表3_PanelA_rows_cols",
+      "ok": true,
+      "detail": "(7, 2)"
+    },
+    {
+      "name": "xlsx_表3_PanelA_all_cells_exact",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "xlsx_表3_PanelB_rows_cols",
+      "ok": true,
+      "detail": "(7, 4)"
+    },
+    {
+      "name": "xlsx_表3_PanelB_all_cells_exact",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "xlsx_表4_rows_cols",
+      "ok": true,
+      "detail": "(10, 6)"
+    },
+    {
+      "name": "xlsx_表4_all_cells_exact",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "xlsx_notes_captions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "xlsx_total_cells_266",
+      "ok": true,
+      "detail": "266"
+    },
+    {
+      "name": "csv_表1_井下伤害位置构成与严重度_exact",
+      "ok": true,
+      "detail": "(10, 10)"
+    },
+    {
+      "name": "csv_表1_井下伤害位置构成与严重度_has_bom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "csv_表2_PanelA_与工作面比较_exact",
+      "ok": true,
+      "detail": "(7, 7)"
+    },
+    {
+      "name": "csv_表2_PanelA_与工作面比较_has_bom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "csv_表2_PanelB_全局检验与矿种分层_exact",
+      "ok": true,
+      "detail": "(7, 7)"
+    },
+    {
+      "name": "csv_表2_PanelB_全局检验与矿种分层_has_bom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "csv_表3_PanelA_每20万工时伤害率趋势_exact",
+      "ok": true,
+      "detail": "(7, 7)"
+    },
+    {
+      "name": "csv_表3_PanelA_每20万工时伤害率趋势_has_bom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "csv_表3_PanelB_位置份额Poisson趋势_exact",
+      "ok": true,
+      "detail": "(7, 7)"
+    },
+    {
+      "name": "csv_表3_PanelB_位置份额Poisson趋势_has_bom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "csv_表4_敏感性分析S1至S8_exact",
+      "ok": true,
+      "detail": "(10, 10)"
+    },
+    {
+      "name": "csv_表4_敏感性分析S1至S8_has_bom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig1_png_tif_exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig1_png_sha_matches_gray",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig1_tif_sha_matches_gray",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig1_mode_L",
+      "ok": true,
+      "detail": "('L', 'L')"
+    },
+    {
+      "name": "fig1_dpi_600",
+      "ok": true,
+      "detail": "((600.0, 600.0), (600.0, 600.0))"
+    },
+    {
+      "name": "fig1_same_size",
+      "ok": true,
+      "detail": "((4063, 2669), (4063, 2669))"
+    },
+    {
+      "name": "fig1_source_csv_matches_orig",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig1_caption_matches_manuscript",
+      "ok": true,
+      "detail": "Figure 1 2005—2024年美国地下矿山井下伤害位置构成与年度例数。P"
+    },
+    {
+      "name": "fig2_png_tif_exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig2_png_sha_matches_gray",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig2_tif_sha_matches_gray",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig2_mode_L",
+      "ok": true,
+      "detail": "('L', 'L')"
+    },
+    {
+      "name": "fig2_dpi_600",
+      "ok": true,
+      "detail": "((600.0, 600.0), (600.0, 600.0))"
+    },
+    {
+      "name": "fig2_same_size",
+      "ok": true,
+      "detail": "((4230, 2334), (4230, 2334))"
+    },
+    {
+      "name": "fig2_source_csv_matches_orig",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig2_caption_matches_manuscript",
+      "ok": true,
+      "detail": "Figure 2 三类主要位置的严重占比与死亡事故类别构成。Panel a sh"
+    },
+    {
+      "name": "fig3_png_tif_exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig3_png_sha_matches_gray",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig3_tif_sha_matches_gray",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig3_mode_L",
+      "ok": true,
+      "detail": "('L', 'L')"
+    },
+    {
+      "name": "fig3_dpi_600",
+      "ok": true,
+      "detail": "((600.0, 600.0), (600.0, 600.0))"
+    },
+    {
+      "name": "fig3_same_size",
+      "ok": true,
+      "detail": "((4113, 1640), (4113, 1640))"
+    },
+    {
+      "name": "fig3_source_csv_matches_orig",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig3_caption_matches_manuscript",
+      "ok": true,
+      "detail": "Figure 3 2000—2024年每20万工时井下伤害率与2005—2024"
+    },
+    {
+      "name": "readme_has_source_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_lists_6_csv_and_xlsx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_lists_3_figures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_no_contact_leak",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readme_no_semicolon_or_emdash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zip_name_first_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zip_integrity_testzip_none",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "zip_member_count_20",
+      "ok": true,
+      "detail": "20"
+    },
+    {
+      "name": "zip_all_under_author_folder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zip_no_traversal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zip_all_staged_files_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zip_member_bytes_match_staged",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "zip_sha_matches_build_meta",
+      "ok": true,
+      "detail": "0d2972c496ce3160c53ccfe2ea1b874e76c8a8080c5afb1a1df3f646356a1623"
+    },
+    {
+      "name": "zip_has_20_members_meta",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "layout_docx_unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "layout_pdf_unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

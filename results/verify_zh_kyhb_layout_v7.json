@@ -1,0 +1,388 @@
+{
+  "checks_total": 69,
+  "passed": 69,
+  "failed": 0,
+  "docx_bytes": 472389,
+  "docx_sha256": "7a7d98690872c57a93d87dd73f67243fbe411324e5d7e89fbb161afca4c6698c",
+  "pdf_bytes": 656897,
+  "pdf_sha256": "061c4f527e18495b4b38885e6ef2580a693186fab81a590129fc097aeb28b0fa",
+  "pdf_pages": 7,
+  "word_stats": {
+    "pages": 7,
+    "words": 8603,
+    "chars": 18717,
+    "chars_with_spaces": 19979,
+    "paragraphs": 356,
+    "page_setup_ok": true
+  },
+  "figure_widths_cm": [
+    15.6,
+    15.8,
+    15.8
+  ],
+  "table_caption_pages": {
+    "1": [
+      3
+    ],
+    "2": [
+      4
+    ],
+    "3": [
+      5
+    ],
+    "4": [
+      5
+    ]
+  },
+  "observations": [
+    "Word 字数统计 8603 超过须知提示的 8000 字（word-like 口径 7,995），按'不宜超过'记录为观察项，投稿时在字数栏如实填写并关注编辑部口径"
+  ],
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "source_md_sha256_unchanged",
+      "pass": true,
+      "detail": "3687efb207ff321970299c04c92b93d49e02d6293f4a847e7aeea8609ad80682"
+    },
+    {
+      "name": "source_parse_4_tables",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "source_parse_20_refs",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "name": "source_parse_3_figures",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "source_title_19_han",
+      "pass": true,
+      "detail": "美国地下矿山井下伤害位置构成与严重占比"
+    },
+    {
+      "name": "source_zh_abstract_442_han",
+      "pass": true,
+      "detail": "442"
+    },
+    {
+      "name": "source_keywords_6",
+      "pass": true,
+      "detail": "安全工程，地下矿山，井下伤害，发生位置，严重占比，采矿方法"
+    },
+    {
+      "name": "source_first_bio_present",
+      "pass": true,
+      "detail": "84"
+    },
+    {
+      "name": "docx_sections_10",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "name": "docx_columns_alternating_1_2",
+      "pass": true,
+      "detail": "['1', '2', '1', '2', '1', '2', '1', '2', '1', '2']"
+    },
+    {
+      "name": "docx_tables_6_objects",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "docx_table_rows",
+      "pass": true,
+      "detail": "[10, 7, 7, 7, 7, 10]"
+    },
+    {
+      "name": "docx_table_cols",
+      "pass": true,
+      "detail": "[8, 7, 5, 2, 4, 6]"
+    },
+    {
+      "name": "docx_figures_embedded_3",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "docx_title_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_en_title_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_authors_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_aff_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_zh_abstract_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_en_abstract_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_zh_keywords_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_en_keywords_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_cls_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_first_bio_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all_body_items_present",
+      "pass": true,
+      "detail": "missing 0: []"
+    },
+    {
+      "name": "all_table_cells_exact",
+      "pass": true,
+      "detail": "mismatch 0: []"
+    },
+    {
+      "name": "table1_cap_cn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table1_cap_en",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table1_note",
+      "pass": true,
+      "detail": "注：严重伤害为DEGREE_INJURY_CD 01与02。构成、严重占比与死亡"
+    },
+    {
+      "name": "table2_cap_cn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table2_cap_en",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table2_note",
+      "pass": true,
+      "detail": "注：Panel A的严重占比比95% CI按Katz对数区间计算，未作多重比较校"
+    },
+    {
+      "name": "table2_panel0_label",
+      "pass": true,
+      "detail": "Panel A 与工作面比较（主5类位置，5次Bonferroni校正）"
+    },
+    {
+      "name": "table2_panel1_label",
+      "pass": true,
+      "detail": "Panel B 全局检验与煤矿、金属非金属分层"
+    },
+    {
+      "name": "table3_cap_cn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table3_cap_en",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table3_note",
+      "pass": true,
+      "detail": "注：伤害率为年度井下伤害数除以年度井下工时乘200 000。"
+    },
+    {
+      "name": "table3_panel0_label",
+      "pass": true,
+      "detail": "Panel A 每20万工时井下伤害率"
+    },
+    {
+      "name": "table3_panel1_label",
+      "pass": true,
+      "detail": "Panel B 2005—2024年位置份额Poisson趋势（以当年井下伤害总数为偏移）"
+    },
+    {
+      "name": "table4_cap_cn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table4_cap_en",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "table4_note",
+      "pass": true,
+      "detail": "注：S5为工作面与最后开放横川合并口径。S8为宽口径严重伤害占全部井下伤害的百分"
+    },
+    {
+      "name": "figure1_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure2_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure3_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all_refs_present",
+      "pass": true,
+      "detail": "missing 0: []"
+    },
+    {
+      "name": "no_markdown_bold_residue",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_table_pipe_residue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_source_version_header_residue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_all_body_paragraphs_10_5pt_16pt",
+      "pass": true,
+      "detail": "ok=25/25, bad=[]"
+    },
+    {
+      "name": "docx_table_text_7_5pt",
+      "pass": true,
+      "detail": "[7.5]"
+    },
+    {
+      "name": "docx_table_figure_captions_7_5pt",
+      "pass": true,
+      "detail": "[('表1 2005—2024', [7.5]), ('Table 1 Comp', [7.5]), ('Figure 1 200', [7.5]), ('表2 位置严重占比的两两', [7.5])]"
+    },
+    {
+      "name": "embedded_media_3",
+      "pass": true,
+      "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+    },
+    {
+      "name": "embedded_media_match_gray_figures",
+      "pass": true,
+      "detail": "['c3e529a304636ec7bcdb63bb6b200cc871fc53bddbd4f89fdaa4cea46a3a5ea6', '6de7b381b8c1250875a3a7aad27ee891d12c110c9af46b5dbe95629da813a08b', 'd7ea2066224762b956a4279bdc1e0bb3f96ee1a15195bab1a51aea3307923a6e']"
+    },
+    {
+      "name": "embedded_media_are_grayscale_L",
+      "pass": true,
+      "detail": "['L', 'L', 'L']"
+    },
+    {
+      "name": "pdf_pages_within_6_8",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "name": "pdf_a4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_page_numbers_1_to_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_no_content_overflow",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pdf_has_all_docx_numeric_tokens",
+      "pass": true,
+      "detail": "missing []"
+    },
+    {
+      "name": "pdf_p1_header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_tables_1_to_4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_figures_1_to_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_panels_ab",
+      "pass": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "name": "pdf_3_images",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "pdf_figure_widths_reasonable",
+      "pass": true,
+      "detail": "[15.6, 15.8, 15.8]"
+    },
+    {
+      "name": "table_captions_found",
+      "pass": true,
+      "detail": "{1: [3], 2: [4], 3: [5], 4: [5]}"
+    },
+    {
+      "name": "table_caption_and_body_same_page",
+      "pass": true,
+      "detail": "{1: True, 2: True, 3: True, 4: True}"
+    },
+    {
+      "name": "word_page_count_matches_pdf",
+      "pass": true,
+      "detail": "(7, 7)"
+    }
+  ]
+}

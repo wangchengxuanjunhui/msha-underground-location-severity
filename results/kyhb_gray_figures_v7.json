@@ -1,0 +1,106 @@
+{
+  "figures": [
+    {
+      "figure": 1,
+      "source_png": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\Figure1.png",
+      "source_sha256": "811f38fb8269015de4dcc3f66dfa63564e5bf1388348f9648dd47dfd5e971156",
+      "source_size": [
+        4063,
+        2669
+      ],
+      "source_mode": "RGBA",
+      "gray_png": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\kyhb_gray\\Figure1.png",
+      "gray_png_sha256": "c3e529a304636ec7bcdb63bb6b200cc871fc53bddbd4f89fdaa4cea46a3a5ea6",
+      "gray_png_bytes": 143280,
+      "gray_png_size": [
+        4063,
+        2669
+      ],
+      "gray_png_mode": "L",
+      "gray_png_dpi": [
+        600.0,
+        600.0
+      ],
+      "gray_tif": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\kyhb_gray\\Figure1.tif",
+      "gray_tif_sha256": "43500f43ea9e5f4baf2e83297333f28085a25efdaac7da05316286934908565e",
+      "gray_tif_bytes": 266042,
+      "gray_tif_size": [
+        4063,
+        2669
+      ],
+      "gray_tif_mode": "L",
+      "gray_tif_dpi": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "figure": 2,
+      "source_png": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\Figure2.png",
+      "source_sha256": "73061b9c257067b7f529e29c3d0954c29f05ac268101ffb1b351d01fc7aa3a35",
+      "source_size": [
+        4230,
+        2334
+      ],
+      "source_mode": "RGBA",
+      "gray_png": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\kyhb_gray\\Figure2.png",
+      "gray_png_sha256": "6de7b381b8c1250875a3a7aad27ee891d12c110c9af46b5dbe95629da813a08b",
+      "gray_png_bytes": 168248,
+      "gray_png_size": [
+        4230,
+        2334
+      ],
+      "gray_png_mode": "L",
+      "gray_png_dpi": [
+        600.0,
+        600.0
+      ],
+      "gray_tif": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\kyhb_gray\\Figure2.tif",
+      "gray_tif_sha256": "09c193d8f35d907924906e0ff09a4f8d2be9e098ba1217331b9b9865aba3b56a",
+      "gray_tif_bytes": 307136,
+      "gray_tif_size": [
+        4230,
+        2334
+      ],
+      "gray_tif_mode": "L",
+      "gray_tif_dpi": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "figure": 3,
+      "source_png": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\Figure3.png",
+      "source_sha256": "9a4a4006ad149468b0006503dd41b1153d6d8ff1284747194f3137c7b5f7e415",
+      "source_size": [
+        4113,
+        1640
+      ],
+      "source_mode": "RGBA",
+      "gray_png": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\kyhb_gray\\Figure3.png",
+      "gray_png_sha256": "d7ea2066224762b956a4279bdc1e0bb3f96ee1a15195bab1a51aea3307923a6e",
+      "gray_png_bytes": 129615,
+      "gray_png_size": [
+        4113,
+        1640
+      ],
+      "gray_png_mode": "L",
+      "gray_png_dpi": [
+        600.0,
+        600.0
+      ],
+      "gray_tif": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-MSHA地下位置方法\\figures\\kyhb_gray\\Figure3.tif",
+      "gray_tif_sha256": "c1925c742cd512854dbae96c88b93b949df7395c879f1ba8611f04f1393fb7d6",
+      "gray_tif_bytes": 189706,
+      "gray_tif_size": [
+        4113,
+        1640
+      ],
+      "gray_tif_mode": "L",
+      "gray_tif_dpi": [
+        600.0,
+        600.0
+      ]
+    }
+  ]
+}
